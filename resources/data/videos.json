@@ -1,0 +1,184 @@
+{
+  "playlist": "PLs0t8EKd6E60pTiqGIeoMX9IHTb0OooNj",
+  "help": "https://help.blazetech.my/docs/getting-started/",
+  "videos": [
+    {
+      "id": "reCPUldOZxg",
+      "title": "How to do e-KYC and AML/PEP Screening on ACE",
+      "slug": "ace-tutorial/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Compliance & Filing",
+      "desc": "See how to run an e-KYC identity check and AML/PEP screening in ACE."
+    },
+    {
+      "id": "OUMzcsjJ9Fs",
+      "title": "Transfer Shares & Generate Share Certificate in 1 Minute",
+      "slug": "transfer-shares-generate-share-certificate-in-1-minute/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Shares & Certificates",
+      "desc": "Transfer shares and create the share certificate in about a minute."
+    },
+    {
+      "id": "t5RdZhm0j6c",
+      "title": "How to Register Members & Create Share Allotment",
+      "slug": "how-to-register-members-create-share-allotment/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Shares & Certificates",
+      "desc": "Register members and create a share allotment, step by step."
+    },
+    {
+      "id": "4Kdxo7-B2Jw",
+      "title": "Add & Replace Auditors Online in Minutes",
+      "slug": "add-replace-auditors-online-in-minutes/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Compliance & Filing",
+      "desc": "Add or replace a company's auditors online."
+    },
+    {
+      "id": "OZpXwkKxJX8",
+      "title": "List All Your Clients in 60 Seconds? EzOpt Makes It Possible!",
+      "slug": "list-all-your-clients-in-60-seconds-ezopt-makes-it-possible/",
+      "roles": [
+        "firm",
+        "cosec"
+      ],
+      "category": "Client Management",
+      "desc": "List all your clients quickly with EzOpt."
+    },
+    {
+      "id": "_JORGlTKs6M",
+      "title": "Link Existing Files Without Reuploading",
+      "slug": "link-existing-files-without-reuploading/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Client Management",
+      "desc": "Link files you already have to a client without uploading them again."
+    },
+    {
+      "id": "sr49xF5aBFc",
+      "title": "Acquire Clients Instantly in EzOpt",
+      "slug": "acquire-clients-instantly-in-ezopt/",
+      "roles": [
+        "firm",
+        "cosec"
+      ],
+      "category": "Client Management",
+      "desc": "Acquire new clients through EzOpt."
+    },
+    {
+      "id": "CoAC2NRBPj4",
+      "title": "Import People Into the Library",
+      "slug": "import-people-into-the-library/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Client Management",
+      "desc": "Bring people into the Library by importing them."
+    },
+    {
+      "id": "7EkJ1gK9IUY",
+      "title": "Instant Access to MYDATA SSM Products",
+      "slug": "instant-access-to-mydata-ssm-products/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Compliance & Filing",
+      "desc": "Get SSM company products through MYDATA inside ACE."
+    },
+    {
+      "id": "PeQxrIwD9RI",
+      "title": "ACE Storeroom – Organize Client Files Like a Pro",
+      "slug": "ace-storeroom-organize-client-files-like-a-pro/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Client Management",
+      "desc": "Keep each client's files organised in the Storeroom."
+    },
+    {
+      "id": "lkfTqW1hZfE",
+      "title": "Protect Client Confidentiality with Assistant Access Control",
+      "slug": "protect-client-confidentiality-with-assistant-access-control/",
+      "roles": [
+        "firm",
+        "cosec"
+      ],
+      "category": "Access & Settings",
+      "desc": "Control which clients an assistant can see to protect confidentiality."
+    },
+    {
+      "id": "yj2KDQ5IRVQ",
+      "title": "Instant Digital Share Certificate Generation",
+      "slug": "instant-digital-share-certificate-generation/",
+      "roles": [
+        "cosec",
+        "assistant",
+        "director"
+      ],
+      "category": "Shares & Certificates",
+      "desc": "Generate digital share certificates instantly."
+    },
+    {
+      "id": "wQTIDKQeUwA",
+      "title": "Simplify Board Resolutions with Online Director Signatures",
+      "slug": "simplify-board-resolutions-with-online-director-signatures/",
+      "roles": [
+        "cosec",
+        "assistant",
+        "director"
+      ],
+      "category": "Documents & Signing",
+      "desc": "Simplify board resolutions with online director signatures."
+    },
+    {
+      "id": "6pzUcwl88Ms",
+      "title": "Generate Certified True Copy Instantly",
+      "slug": "generate-certified-true-copy-instantly/",
+      "roles": [
+        "cosec",
+        "assistant"
+      ],
+      "category": "Documents & Signing",
+      "desc": "Generate a Certified True Copy instantly."
+    }
+  ],
+  "categories": [
+    {
+      "key": "Client Management",
+      "icon": "people"
+    },
+    {
+      "key": "Shares & Certificates",
+      "icon": "document"
+    },
+    {
+      "key": "Documents & Signing",
+      "icon": "send"
+    },
+    {
+      "key": "Compliance & Filing",
+      "icon": "shield"
+    },
+    {
+      "key": "Access & Settings",
+      "icon": "users"
+    }
+  ]
+}

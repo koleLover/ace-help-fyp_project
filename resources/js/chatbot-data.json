@@ -1,0 +1,1550 @@
+{
+  "knowledgeEntries": [
+    {
+      "id": "new-firm",
+      "role": "Firm",
+      "module": "Firm registration",
+      "keywords": [
+        "add a new firm",
+        "create a firm",
+        "register a firm",
+        "new firm"
+      ],
+      "answer": {
+        "en": "I cannot verify a customer-facing procedure for creating a new Firm account from the current prototype knowledge. Firm creation may require an authorised administrative process.",
+        "ms": "Saya tidak dapat mengesahkan prosedur pelanggan untuk mencipta akaun Firm baharu daripada pengetahuan prototaip semasa. Penciptaan Firm mungkin memerlukan proses pentadbiran yang dibenarkan."
+      },
+      "steps": {
+        "en": [
+          "Confirm whether you need a new Firm account or a Cosec account under an existing Firm.",
+          "Ask an authorised ACE administrator or support team to verify the current registration process."
+        ],
+        "ms": [
+          "Sahkan sama ada anda memerlukan akaun Firm baharu atau akaun Cosec di bawah Firm sedia ada.",
+          "Minta pentadbir ACE atau pasukan sokongan yang dibenarkan mengesahkan proses pendaftaran semasa."
+        ]
+      },
+      "source": "ACE Central Knowledge — procedure not available in prototype",
+      "lastUpdated": {
+        "en": "Not live-verified",
+        "ms": "Belum disahkan secara langsung"
+      }
+    },
+    {
+      "id": "firm-cosec",
+      "role": "Firm",
+      "module": "Cosec account management",
+      "keywords": [
+        "add cosec",
+        "new cosec",
+        "cosec account",
+        "register cosec",
+        "manage cosec"
+      ],
+      "answer": {
+        "en": "Firm users can manage Cosec accounts where that function is available to their subscription and permissions.",
+        "ms": "Pengguna Firm boleh mengurus akaun Cosec apabila fungsi tersebut tersedia dalam langganan dan kebenaran mereka."
+      },
+      "steps": {
+        "en": [
+          "Sign in with an authorised Firm account.",
+          "Open the Cosec or subscription management area.",
+          "Choose the available registration action, enter the required details, and review before confirming."
+        ],
+        "ms": [
+          "Log masuk menggunakan akaun Firm yang dibenarkan.",
+          "Buka bahagian pengurusan Cosec atau langganan.",
+          "Pilih tindakan pendaftaran yang tersedia, masukkan maklumat diperlukan dan semak sebelum mengesahkan."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Firm / Cosec accounts",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/firm-user/subscription/register-a-new-cosec/"
+    },
+    {
+      "id": "firm-clients",
+      "role": "Firm",
+      "module": "Clients and groups",
+      "keywords": [
+        "client group",
+        "client groups",
+        "manage clients",
+        "manage my clients",
+        "group clients",
+        "firm clients"
+      ],
+      "answer": {
+        "en": "Firm users can review their client portfolio and organise clients into groups when those controls are available.",
+        "ms": "Pengguna Firm boleh menyemak portfolio pelanggan dan menyusun pelanggan ke dalam kumpulan apabila kawalan tersebut tersedia."
+      },
+      "steps": {
+        "en": [
+          "Open the Firm Clients area.",
+          "Select the client you want to review, or open Groups to organise multiple clients.",
+          "Save only the changes allowed by your account permissions."
+        ],
+        "ms": [
+          "Buka bahagian Firm Clients.",
+          "Pilih pelanggan yang ingin disemak, atau buka Groups untuk menyusun beberapa pelanggan.",
+          "Simpan hanya perubahan yang dibenarkan oleh akaun anda."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Firm clients and groups",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/firm-user/clients/"
+    },
+    {
+      "id": "firm-subscription",
+      "role": "Firm",
+      "module": "Subscription",
+      "keywords": [
+        "subscription",
+        "check my subscription",
+        "renewal",
+        "renew subscription",
+        "package"
+      ],
+      "answer": {
+        "en": "Subscription information belongs to the Firm journey. The exact options shown depend on the Firm account and current package.",
+        "ms": "Maklumat langganan berada dalam perjalanan Firm. Pilihan sebenar bergantung pada akaun Firm dan pakej semasa."
+      },
+      "steps": {
+        "en": [
+          "Sign in as an authorised Firm user.",
+          "Open Subscription to review the current package or renewal information.",
+          "Verify the displayed details before starting any available renewal action."
+        ],
+        "ms": [
+          "Log masuk sebagai pengguna Firm yang dibenarkan.",
+          "Buka Subscription untuk menyemak pakej semasa atau maklumat pembaharuan.",
+          "Sahkan butiran yang dipaparkan sebelum memulakan tindakan pembaharuan yang tersedia."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Firm subscription",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/firm-user/subscription/"
+    },
+    {
+      "id": "firm-tasks",
+      "role": "Firm",
+      "module": "Task management",
+      "keywords": [
+        "firm tasks",
+        "view tasks",
+        "task listing",
+        "monitor tasks"
+      ],
+      "answer": {
+        "en": "As a Firm, you can only view the Task Listing. You cannot create, edit or complete tasks, because the Cosec does that.",
+        "ms": "Sebagai Firm, anda hanya boleh melihat Task Listing. Anda tidak boleh mencipta, mengedit atau melengkapkan tugasan kerana Cosec yang melakukannya."
+      },
+      "steps": {
+        "en": [
+          "Open Tasks from the menu.",
+          "Filter the list by Cosec or by client.",
+          "Check each task's status (PENDING or COMPLETED) and deadline."
+        ],
+        "ms": [
+          "Buka Tasks daripada menu.",
+          "Tapis senarai mengikut Cosec atau klien.",
+          "Semak status (PENDING atau COMPLETED) dan tarikh akhir setiap tugasan."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Firm tasks",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/firm-user/tasks/"
+    },
+    {
+      "id": "cosec-records",
+      "role": "Cosec",
+      "module": "Client and company records",
+      "keywords": [
+        "company records",
+        "manage company records",
+        "client records",
+        "company information",
+        "client information"
+      ],
+      "answer": {
+        "en": "Cosec users can maintain client and company information that is available to their account.",
+        "ms": "Pengguna Cosec boleh menyelenggara maklumat pelanggan dan syarikat yang tersedia kepada akaun mereka."
+      },
+      "steps": {
+        "en": [
+          "Open Clients and select the relevant company.",
+          "Open Client Information or the appropriate record section.",
+          "Review the details, make permitted updates, and save after checking accuracy."
+        ],
+        "ms": [
+          "Buka Clients dan pilih syarikat berkaitan.",
+          "Buka Client Information atau bahagian rekod yang sesuai.",
+          "Semak butiran, buat kemas kini yang dibenarkan dan simpan selepas memastikan ketepatan."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Cosec client records",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/cosec-user/client-menu/client-information/"
+    },
+    {
+      "id": "cosec-registers",
+      "role": "Cosec",
+      "module": "Statutory registers",
+      "keywords": [
+        "statutory register",
+        "statutory registers",
+        "register of members",
+        "register of directors",
+        "find registers",
+        "company register"
+      ],
+      "answer": {
+        "en": "Statutory registers are documented within the selected client's menu for Cosec users. Available register types depend on the company record and permissions.",
+        "ms": "Daftar berkanun didokumenkan dalam menu pelanggan yang dipilih untuk pengguna Cosec. Jenis daftar yang tersedia bergantung pada rekod syarikat dan kebenaran."
+      },
+      "steps": {
+        "en": [
+          "Open Clients and choose the relevant company.",
+          "Open the Client Menu and select the required register, such as Members or Directors.",
+          "Review or update the register only through the actions available to you."
+        ],
+        "ms": [
+          "Buka Clients dan pilih syarikat berkaitan.",
+          "Buka Client Menu dan pilih daftar diperlukan, seperti Members atau Directors.",
+          "Semak atau kemas kini daftar hanya melalui tindakan yang tersedia kepada anda."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Cosec registers",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/cosec-user/client-menu/register-of-members/"
+    },
+    {
+      "id": "cosec-documents",
+      "role": "Cosec",
+      "module": "Documents, templates and filings",
+      "keywords": [
+        "prepare company documents",
+        "company documents",
+        "company filings",
+        "manage filings",
+        "filing",
+        "template",
+        "storeroom"
+      ],
+      "answer": {
+        "en": "Cosec document work may use client templates and the client storeroom. Filing steps vary by document type, so this prototype cannot verify one universal submission process.",
+        "ms": "Kerja dokumen Cosec mungkin menggunakan templat pelanggan dan storeroom pelanggan. Langkah pemfailan berbeza mengikut jenis dokumen, jadi prototaip ini tidak dapat mengesahkan satu proses penghantaran umum."
+      },
+      "steps": {
+        "en": [
+          "Select the relevant client and identify the required document or filing.",
+          "Use the appropriate approved template or existing client record.",
+          "Review the completed document and follow the specific filing workflow available for that item."
+        ],
+        "ms": [
+          "Pilih pelanggan berkaitan dan kenal pasti dokumen atau pemfailan yang diperlukan.",
+          "Gunakan templat diluluskan atau rekod pelanggan sedia ada yang sesuai.",
+          "Semak dokumen yang lengkap dan ikuti aliran pemfailan khusus yang tersedia untuk item tersebut."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Cosec documents",
+      "lastUpdated": {
+        "en": "Procedure varies; not live-verified",
+        "ms": "Prosedur berbeza; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/cosec-user/templates/"
+    },
+    {
+      "id": "assistant-tasks",
+      "role": "Assistant",
+      "module": "Assigned tasks",
+      "keywords": [
+        "assigned tasks",
+        "view my tasks",
+        "view assigned tasks",
+        "task progress",
+        "progress of a task",
+        "check progress",
+        "my task"
+      ],
+      "answer": {
+        "en": "Assistant users should see only tasks and clients assigned to them. Task visibility and status actions depend on the assignment.",
+        "ms": "Pengguna Assistant sepatutnya melihat hanya tugasan dan pelanggan yang diberikan kepada mereka. Paparan tugasan dan tindakan status bergantung pada penugasan."
+      },
+      "steps": {
+        "en": [
+          "Sign in with your Assistant account and open the assigned work area.",
+          "Select the relevant task to read its client context, instructions, and current status.",
+          "Use the available status action after completing the assigned work."
+        ],
+        "ms": [
+          "Log masuk menggunakan akaun Assistant dan buka bahagian kerja yang diberikan.",
+          "Pilih tugasan berkaitan untuk membaca konteks pelanggan, arahan dan status semasa.",
+          "Gunakan tindakan status yang tersedia selepas menyiapkan kerja yang diberikan."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Assistant tasks",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/assistant/assistant-overview/"
+    },
+    {
+      "id": "assistant-documents",
+      "role": "Assistant",
+      "module": "Document preparation and review",
+      "keywords": [
+        "submit documents",
+        "submit a document",
+        "prepare and submit",
+        "prepare document",
+        "document review",
+        "send document"
+      ],
+      "answer": {
+        "en": "Assistants can prepare documents within their assigned access. Submission or review actions should only be used when the assigned workflow provides them.",
+        "ms": "Assistant boleh menyediakan dokumen dalam akses yang diberikan. Tindakan penghantaran atau semakan hanya patut digunakan apabila aliran tugasan menyediakannya."
+      },
+      "steps": {
+        "en": [
+          "Open the assigned task and confirm the required document.",
+          "Prepare the document using the instructions and client information available to you.",
+          "Review your work, then choose Submit for Review only if that action appears in the workflow."
+        ],
+        "ms": [
+          "Buka tugasan yang diberikan dan sahkan dokumen diperlukan.",
+          "Sediakan dokumen menggunakan arahan dan maklumat pelanggan yang tersedia.",
+          "Semak kerja anda, kemudian pilih Submit for Review hanya jika tindakan itu muncul dalam aliran kerja."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Assistant document flow",
+      "lastUpdated": {
+        "en": "Demonstration workflow; not live-verified",
+        "ms": "Aliran demonstrasi; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/assistant/"
+    },
+    {
+      "id": "assistant-onboarding",
+      "role": "Assistant",
+      "module": "Client onboarding",
+      "keywords": [
+        "client onboarding",
+        "assist with onboarding",
+        "onboarding",
+        "new client task",
+        "new clients"
+      ],
+      "answer": {
+        "en": "ACE documents Assistant involvement in new-client onboarding tasks when those tasks are assigned by an authorised user.",
+        "ms": "ACE mendokumenkan penglibatan Assistant dalam tugasan onboarding pelanggan baharu apabila tugasan diberikan oleh pengguna yang dibenarkan."
+      },
+      "steps": {
+        "en": [
+          "Open the assigned onboarding task.",
+          "Review the client details and requested onboarding information.",
+          "Complete only the assigned steps and update or submit the task through available actions."
+        ],
+        "ms": [
+          "Buka tugasan onboarding yang diberikan.",
+          "Semak butiran pelanggan dan maklumat onboarding yang diminta.",
+          "Lengkapkan hanya langkah yang diberikan dan kemas kini atau hantar tugasan melalui tindakan tersedia."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Assistant onboarding",
+      "lastUpdated": {
+        "en": "Mapped from public guide; not live-verified",
+        "ms": "Dipetakan daripada panduan awam; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/assistant/assistant-overview/on-boarding-new-clients-tasks/"
+    },
+    {
+      "id": "director-approvals",
+      "role": "Director",
+      "module": "Reviews and responses",
+      "keywords": [
+        "pending approval",
+        "pending approvals",
+        "approval request",
+        "respond to approval",
+        "approve a task",
+        "approve task",
+        "approval status",
+        "approve"
+      ],
+      "answer": {
+        "en": "Director actions depend on the specific item and assigned permissions. This prototype cannot confirm that every pending item supports approval.",
+        "ms": "Tindakan Director bergantung pada item tertentu dan kebenaran yang diberikan. Prototaip ini tidak dapat mengesahkan bahawa setiap item tertunda menyokong kelulusan."
+      },
+      "steps": {
+        "en": [
+          "Open the pending or assigned item made available to your account.",
+          "Review the details and supporting documents.",
+          "Choose Review, Respond, or Approve only when that action is displayed and permitted."
+        ],
+        "ms": [
+          "Buka item tertunda atau ditugaskan yang tersedia kepada akaun anda.",
+          "Semak butiran dan dokumen sokongan.",
+          "Pilih Review, Respond atau Approve hanya apabila tindakan itu dipaparkan dan dibenarkan."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Director review flow",
+      "lastUpdated": {
+        "en": "Demonstration workflow; not live-verified",
+        "ms": "Aliran demonstrasi; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/ace-documentation/quickstart/director-account/"
+    },
+    {
+      "id": "director-board",
+      "role": "Director",
+      "module": "Board documents",
+      "keywords": [
+        "board documents",
+        "board document",
+        "board papers",
+        "find board",
+        "director documents"
+      ],
+      "answer": {
+        "en": "Directors should access only board documents that have been shared with or assigned to their account. Exact navigation is not verified in the prototype knowledge.",
+        "ms": "Director sepatutnya mengakses hanya dokumen lembaga yang dikongsi atau diberikan kepada akaun mereka. Navigasi sebenar belum disahkan dalam pengetahuan prototaip."
+      },
+      "steps": {
+        "en": [
+          "Open your assigned items, inbox, or available board-document area.",
+          "Select the relevant item and review the attached material.",
+          "If the document is missing, contact the responsible company-secretarial user."
+        ],
+        "ms": [
+          "Buka item ditugaskan, peti masuk atau bahagian dokumen lembaga yang tersedia.",
+          "Pilih item berkaitan dan semak bahan yang dilampirkan.",
+          "Jika dokumen tiada, hubungi pengguna company-secretarial yang bertanggungjawab."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Director documents",
+      "lastUpdated": {
+        "en": "Navigation not live-verified",
+        "ms": "Navigasi belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/ace-documentation/quickstart/director-account/"
+    },
+    {
+      "id": "director-items",
+      "role": "Director",
+      "module": "Assigned items",
+      "keywords": [
+        "assigned items",
+        "my assigned items",
+        "check assigned",
+        "director items",
+        "pending items",
+        "inbox"
+      ],
+      "answer": {
+        "en": "A Director should focus on items specifically shared with or assigned to their account. Available actions vary by item.",
+        "ms": "Director perlu memberi tumpuan kepada item yang dikongsi atau diberikan secara khusus kepada akaun mereka. Tindakan tersedia berbeza mengikut item."
+      },
+      "steps": {
+        "en": [
+          "Open the available inbox, notification, or assigned-item area.",
+          "Select an item to review its status and supporting information.",
+          "Respond only through the actions made available for that item."
+        ],
+        "ms": [
+          "Buka peti masuk, notifikasi atau bahagian item ditugaskan yang tersedia.",
+          "Pilih item untuk menyemak status dan maklumat sokongan.",
+          "Beri respons hanya melalui tindakan yang tersedia untuk item tersebut."
+        ]
+      },
+      "source": "ACE Central Knowledge prototype · Director assigned items",
+      "lastUpdated": {
+        "en": "Demonstration workflow; not live-verified",
+        "ms": "Aliran demonstrasi; belum disahkan secara langsung"
+      },
+      "guideUrl": "https://help.blazetech.my/docs/ace-documentation/quickstart/director-account/"
+    },
+    {
+      "id": "role-overview",
+      "role": "All roles",
+      "module": "Role overview",
+      "keywords": [
+        "what can each role do",
+        "all roles",
+        "role overview",
+        "firm cosec assistant director",
+        "difference between roles",
+        "use the ace system",
+        "ace roles"
+      ],
+      "answer": {
+        "en": "ACE uses role-based access: Firm manages firm-level accounts and oversight; Cosec manages company-secretarial records; Assistant works on assigned clients and tasks; Director reviews assigned items and responds where permitted.",
+        "ms": "ACE menggunakan akses berdasarkan peranan: Firm mengurus akaun dan pemantauan peringkat firma; Cosec mengurus rekod kesetiausahaan syarikat; Assistant mengurus pelanggan dan tugasan yang diberikan; Director menyemak item dan memberi respons apabila dibenarkan."
+      },
+      "steps": {
+        "en": [
+          "Choose the role that matches your account.",
+          "Open that role's guide to see its main responsibilities.",
+          "Remember that exact actions still depend on account permissions and assignments."
+        ],
+        "ms": [
+          "Pilih peranan yang sepadan dengan akaun anda.",
+          "Buka panduan peranan tersebut untuk melihat tanggungjawab utama.",
+          "Ingat bahawa tindakan sebenar masih bergantung pada kebenaran dan penugasan akaun."
+        ]
+      },
+      "source": "ACE Interactive Journey · role model",
+      "lastUpdated": {
+        "en": "Prototype content; not live-verified",
+        "ms": "Kandungan prototaip; belum disahkan secara langsung"
+      }
+    },
+    {
+      "id": "activate-account",
+      "role": "All users",
+      "module": "Activating an account",
+      "keywords": [
+        "activate account",
+        "activate my account",
+        "set password",
+        "reset password",
+        "first login",
+        "activation email"
+      ],
+      "answer": {
+        "en": "A new account starts with a random password that nobody knows, not even the person who created it. You set your own password like this:",
+        "ms": "Akaun baharu bermula dengan kata laluan rawak yang tiada sesiapa tahu. Anda menetapkan kata laluan sendiri melalui e-mel pendaftaran."
+      },
+      "steps": {
+        "en": [
+          "Open the registration email and click the button “CLICK HERE TO RESET YOUR PASSWORD”.",
+          "Type the email address used for your ACE registration and submit.",
+          "Open the second email, “Reset Password Notification”, and click “Reset Password”. This link works for 24 hours.",
+          "Enter your email, then type your new password twice.",
+          "Done. You are logged in automatically."
+        ],
+        "ms": [
+          "Buka e-mel pendaftaran dan klik butang CLICK HERE TO RESET YOUR PASSWORD.",
+          "Taip alamat e-mel yang digunakan untuk pendaftaran ACE dan hantar.",
+          "Buka e-mel kedua, Reset Password Notification, dan klik Reset Password. Pautan sah selama 24 jam.",
+          "Masukkan e-mel, kemudian taip kata laluan baharu dua kali.",
+          "Kata laluan mesti sekurang-kurangnya 8 aksara dengan 1 huruf besar, 1 huruf kecil, 1 nombor dan 1 simbol."
+        ]
+      },
+      "source": "ACE Interactive Journey · Activating an account",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#activate-account"
+    },
+    {
+      "id": "security-2fa",
+      "role": "All users",
+      "module": "Security: MFA and 2FA",
+      "keywords": [
+        "2fa",
+        "mfa",
+        "two factor",
+        "two-factor",
+        "authenticator",
+        "verification code",
+        "enable security"
+      ],
+      "answer": {
+        "en": "Two-factor authentication (2FA) adds a second check after your password, so a stolen or guessed password alone is not enough to get in.",
+        "ms": "Pengesahan dua faktor (2FA) menambah semakan kedua selepas kata laluan anda, supaya kata laluan yang dicuri tidak cukup untuk masuk."
+      },
+      "steps": {
+        "en": [
+          "Click your name (top-right), then SECURITY.",
+          "Click Enable Two-Factor Authentication.",
+          "Choose Email Verification or Authenticator App.",
+          "Enter the 6-digit code (scan the QR code first if you chose the app).",
+          "Click Confirm & Enable. You can switch method later from the same page."
+        ],
+        "ms": [
+          "Klik nama anda di penjuru kanan atas, kemudian SECURITY.",
+          "Klik Enable Two-Factor Authentication.",
+          "Pilih Email Verification atau Authenticator App.",
+          "Masukkan kod 6 digit (imbas kod QR dahulu jika memilih aplikasi).",
+          "Klik Confirm & Enable. Anda boleh tukar kaedah kemudian dari halaman yang sama."
+        ]
+      },
+      "source": "ACE Interactive Journey · Security: MFA and 2FA",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#mfa"
+    },
+    {
+      "id": "session-timeout",
+      "role": "All users",
+      "module": "Session timeout",
+      "keywords": [
+        "session timeout",
+        "timeout",
+        "signed out",
+        "auto sign out",
+        "inactivity",
+        "log out automatically"
+      ],
+      "answer": {
+        "en": "If you are inactive for a while, ACE signs you out to protect your account. The default is 10 minutes and you can pick anything from 10 to 30 minutes.",
+        "ms": "ACE log keluar anda secara automatik selepas tidak aktif. Lalainya 10 minit dan anda boleh pilih antara 10 hingga 30 minit."
+      },
+      "steps": {
+        "en": [
+          "Go to SECURITY under your profile menu, choose a time and click UPDATE",
+          "About 30 seconds before sign-out a countdown appears: choose “Stay Signed In” or “Log Out”",
+          "With many tabs open, activity in one tab keeps all of them signed in, and a logout in one signs out all"
+        ],
+        "ms": [
+          "Pergi ke SECURITY di bawah menu profil anda.",
+          "Pilih masa tamat dan klik UPDATE.",
+          "Kira-kira 30 saat sebelum log keluar, satu kiraan detik muncul: pilih Stay Signed In atau Log Out.",
+          "Jika banyak tab dibuka, aktiviti dalam satu tab mengekalkan semua tab."
+        ]
+      },
+      "source": "ACE Interactive Journey · Session timeout",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#session-timeout"
+    },
+    {
+      "id": "subscription-packages",
+      "role": "Firm",
+      "module": "Subscription packages",
+      "keywords": [
+        "subscription packages",
+        "ace lite",
+        "ace med",
+        "ace pro",
+        "which package",
+        "how to subscribe"
+      ],
+      "answer": {
+        "en": "Each Firm subscribes to a package, which decides how many Cosecs, clients, assistants and directors it can have.",
+        "ms": "Setiap Firm melanggan satu pakej yang menentukan bilangan Cosec, klien, assistant dan director. Ada tiga pakej: ACE Lite, ACE Med dan ACE Pro."
+      },
+      "steps": {
+        "en": [],
+        "ms": [
+          "ACE Lite: 1 Cosec, 100 klien, 2 assistant, 5 director.",
+          "ACE Med: 1 Cosec, 500 klien, 20 assistant, 10 director.",
+          "ACE Pro: 3 Cosec, 1000 klien, assistant tanpa had, 15 director.",
+          "Untuk melanggan, isi borang hubungi. Mereka membalas dalam masa 48 jam."
+        ]
+      },
+      "source": "ACE Interactive Journey · Subscription packages",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#packages"
+    },
+    {
+      "id": "business-plans",
+      "role": "Firm",
+      "module": "Business Plans",
+      "keywords": [
+        "business plan",
+        "business plans",
+        "attach template",
+        "template category",
+        "plan price",
+        "create business plan"
+      ],
+      "answer": {
+        "en": "A Business Plan is a package set up by the Firm. It has a name, a price and remarks, and it groups templates into categories. The plan a client is on decides which templates the Cosec can use for that client.",
+        "ms": "Business Plan ialah pakej yang disediakan oleh Firm dengan nama, harga dan catatan. Ia mengumpulkan template mengikut kategori dan menentukan template yang boleh digunakan oleh klien."
+      },
+      "steps": {
+        "en": [
+          "Log in as Firm and open Business Plan.",
+          "Click CREATE BUSINESS PLAN. Fill in the status, name, price and remarks (newer versions require a price).",
+          "Open the new plan and click ADD NEW CATEGORY.",
+          "Inside the category click ATTACH TEMPLATE, tick the templates and click SUBMIT.",
+          "To move a client to another plan, the Cosec opens Clients > the client > Client Information > EDIT, changes Business Plan and clicks UPDATE."
+        ],
+        "ms": [
+          "Log masuk sebagai Firm dan buka Business Plan.",
+          "Klik CREATE BUSINESS PLAN dan isi status, nama, harga dan catatan.",
+          "Buka plan itu dan klik ADD NEW CATEGORY.",
+          "Dalam kategori, klik ATTACH TEMPLATE, tandakan template dan klik SUBMIT.",
+          "Untuk menukar plan klien, Cosec buka klien > Client Information > EDIT, tukar Business Plan dan klik UPDATE."
+        ]
+      },
+      "source": "ACE Interactive Journey · Business Plans",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#business-plans"
+    },
+    {
+      "id": "director-esign",
+      "role": "Cosec / Director",
+      "module": "Director e-Signature",
+      "keywords": [
+        "e-sign",
+        "esign",
+        "e-signature",
+        "director signature",
+        "request signature",
+        "sign online",
+        "signature request"
+      ],
+      "answer": {
+        "en": "A Cosec can send a template to the directors of a client for signing. The directors are notified, sign online, and their saved signatures appear on the document.",
+        "ms": "Cosec boleh menghantar template kepada pengarah klien untuk ditandatangani. Pengarah dimaklumkan, menandatangan dalam talian, dan tandatangan mereka muncul pada dokumen."
+      },
+      "steps": {
+        "en": [
+          "Cosec: open Clients > the client > Templates, then open a template such as DR Appointment of Director.",
+          "Fill in the Manual Data Entry fields and tick the directors (at least one). Click REFRESH PREVIEW.",
+          "Click REQUEST SIGNATURE. Each director shows the status NOTIFIED and gets a task called New Signature Request.",
+          "Director: log in, open the pending task and the document, click APPROVE (or REJECT), choose a saved signature and click SIGN DOCUMENT.",
+          "Cosec: the director now shows as approved or signed. Use SAVE AS PDF, DOWNLOAD or PRINT.",
+          "After a director has signed, the Cosec can use REFRESH PREVIEW, CHANGE STATUS or REMOVE TEMPLATE to update or withdraw the request."
+        ],
+        "ms": [
+          "Cosec: buka Clients > klien > Templates, kemudian buka template seperti DR Appointment of Director.",
+          "Isi ruang Manual Data Entry dan tandakan pengarah (sekurang-kurangnya satu). Klik REFRESH PREVIEW.",
+          "Klik REQUEST SIGNATURE. Setiap pengarah menunjukkan status NOTIFIED.",
+          "Director: buka tugasan, buka dokumen, klik APPROVE (atau REJECT), pilih tandatangan tersimpan dan klik SIGN DOCUMENT.",
+          "Cosec: selepas itu gunakan SAVE AS PDF, DOWNLOAD atau PRINT."
+        ]
+      },
+      "source": "ACE Interactive Journey · Director e-Signature",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#esign"
+    },
+    {
+      "id": "signature-ctc",
+      "role": "Cosec",
+      "module": "Signature and CTC Stamp",
+      "keywords": [
+        "ctc signature",
+        "create signature",
+        "upload signature",
+        "my signature",
+        "certified true copy",
+        "ctc stamp"
+      ],
+      "answer": {
+        "en": "Your signature is kept in your profile and is reused on documents, certificates and certified true copies.",
+        "ms": "Tandatangan anda disimpan dalam profil dan digunakan semula pada dokumen, sijil dan salinan benar yang diperakui."
+      },
+      "steps": {
+        "en": [
+          "Click your name at the top right, then COSEC PROFILE, then Signature.",
+          "Click CREATE SIGNATURE ONLINE and draw with the mouse, then Save Signature. Or click UPLOAD SIGNATURE IMAGE.",
+          "To remove it, click REMOVE THIS SIGNATURE.",
+          "For Certified True Copy, click USE AS CTC, choose the CTC Date and check the preview stamp, then SAVE. You can keep several dated CTC signatures."
+        ],
+        "ms": [
+          "Klik nama anda di penjuru kanan atas, kemudian COSEC PROFILE, kemudian Signature.",
+          "Klik CREATE SIGNATURE ONLINE dan lukis dengan tetikus, kemudian Save Signature. Atau klik UPLOAD SIGNATURE IMAGE.",
+          "Untuk membuang, klik REMOVE THIS SIGNATURE.",
+          "Untuk Certified True Copy, klik USE AS CTC, pilih CTC Date dan semak pratonton cop, kemudian SAVE."
+        ]
+      },
+      "source": "ACE Interactive Journey · Signature and CTC Stamp",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#signatures"
+    },
+    {
+      "id": "adding-clients",
+      "role": "Cosec",
+      "module": "Adding clients",
+      "keywords": [
+        "add client",
+        "add a client",
+        "import client",
+        "import mbrs",
+        "section 14",
+        "import excel",
+        "new client",
+        "client transfer requests"
+      ],
+      "answer": {
+        "en": "A Cosec can add a company by hand or import it. The Client Listing has the buttons for each way.",
+        "ms": "Cosec boleh menambah syarikat dengan tangan atau mengimportnya. Senarai Klien mempunyai butang untuk setiap cara."
+      },
+      "steps": {
+        "en": [
+          "ADD CLIENT: Fill in the form. Company name, date appointed, SSM and old SSM number, incorporation date and financial year end are required.",
+          "IMPORT MBRS: Upload the MBRS file for an existing company.",
+          "IMPORT SECTION 14: For a newly started company (newer version).",
+          "IMPORT EXCEL: Upload a sheet with client name, registration numbers, incorporation date and financial year end.",
+          "CLIENT TRANSFER REQUESTS: Shows clients that another firm has transferred to you. Open it to accept them (a number badge shows how many are waiting).",
+          "IMPORT VIA PDF: On older screens, a client can also be imported from a PDF file."
+        ],
+        "ms": [
+          "ADD CLIENT: isi borang. Nama syarikat, tarikh pelantikan, nombor SSM dan SSM lama, tarikh diperbadankan dan hujung tahun kewangan diperlukan.",
+          "IMPORT MBRS: muat naik fail MBRS bagi syarikat sedia ada.",
+          "IMPORT SECTION 14: untuk syarikat yang baru bermula (versi baharu).",
+          "IMPORT EXCEL: muat naik helaian dengan nama klien, nombor pendaftaran, tarikh diperbadankan dan hujung tahun kewangan.",
+          "Selepas import, gunakan lajur Assistant (ADD atau VIEW) untuk memberi setiap klien assistant."
+        ]
+      },
+      "source": "ACE Interactive Journey · Adding clients",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#add-clients"
+    },
+    {
+      "id": "share-allotment",
+      "role": "Cosec",
+      "module": "Share allotments and types",
+      "keywords": [
+        "share allotment",
+        "allot shares",
+        "allotment",
+        "share type",
+        "preference shares",
+        "new share type"
+      ],
+      "answer": {
+        "en": "Shares are managed in a client's Register of Members. An allotment is saved as a draft first, and once processed it can no longer be changed.",
+        "ms": "Saham diurus dalam Register of Members klien. Peruntukan disimpan sebagai draf dahulu, dan selepas diproses ia tidak boleh diubah lagi."
+      },
+      "steps": {
+        "en": [
+          "Open Clients > the client > Register of Members > SHARES TRANSACTIONS > CREATE ALLOTMENT PROCESS.",
+          "Choose the Type of Share and the Transaction Date.",
+          "Click SELECT RECIPIENTS (hold Ctrl to choose many). Enter Number of Shares and Consideration (RM) for each.",
+          "Click SAVE AS DRAFT. You can still upload files or click DELETE ALLOTMENT.",
+          "Click PROCESS ALLOTMENT and confirm. The register is updated."
+        ],
+        "ms": [
+          "Buka Clients > klien > Register of Members > SHARES TRANSACTIONS > CREATE ALLOTMENT PROCESS.",
+          "Pilih Type of Share dan Transaction Date.",
+          "Klik SELECT RECIPIENTS (tekan Ctrl untuk memilih ramai). Masukkan Number of Shares dan Consideration (RM).",
+          "Klik SAVE AS DRAFT. Anda masih boleh memuat naik fail atau klik DELETE ALLOTMENT.",
+          "Klik PROCESS ALLOTMENT dan sahkan. Daftar dikemas kini."
+        ]
+      },
+      "source": "ACE Interactive Journey · Share allotments and types",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#shares"
+    },
+    {
+      "id": "share-transfer",
+      "role": "Cosec",
+      "module": "Share transfer, reduction and certificates",
+      "keywords": [
+        "share transfer",
+        "transfer shares",
+        "reduce shares",
+        "share reduction",
+        "share certificate",
+        "generate certificate"
+      ],
+      "answer": {
+        "en": "Open a member in the Register of Members, then open one of their share certificates to see the actions.",
+        "ms": "Buka ahli dalam Register of Members, kemudian buka satu sijil sahamnya untuk melihat tindakan: pindah, kurangkan atau jana sijil."
+      },
+      "steps": {
+        "en": [
+          "To transfer, click TRANSFER, then SELECT RECIPIENTS. Enter the shares each recipient receives and the consideration. The balance updates by itself.",
+          "Pick the transaction date and click SAVE DRAFT or PROCESS TRANSFER. The old certificate becomes CANCELLED and new certificates are issued.",
+          "To reduce shares, click REDUCTION, fill in the reduction amount and consideration and click SAVE AS DRAFT.",
+          "To print a certificate, click GENERATE CERTIFICATE, then SELECT SIGNATORIES. Include your signature and choose at most 2 directors."
+        ],
+        "ms": [
+          "Untuk pindah, klik TRANSFER, kemudian SELECT RECIPIENTS. Masukkan saham yang diterima dan balasan. Baki dikemas kini secara automatik.",
+          "Pilih tarikh transaksi dan klik SAVE DRAFT atau PROCESS TRANSFER. Sijil lama menjadi CANCELLED dan sijil baharu dikeluarkan.",
+          "Untuk kurangkan saham, klik REDUCTION, isi jumlah dan balasan, kemudian SAVE AS DRAFT.",
+          "Untuk cetak sijil, klik GENERATE CERTIFICATE, kemudian SELECT SIGNATORIES. Masukkan tandatangan anda dan pilih paling banyak 2 pengarah."
+        ]
+      },
+      "source": "ACE Interactive Journey · Share transfer, reduction and certificates",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#share-transfer"
+    },
+    {
+      "id": "mbrs-file",
+      "role": "Cosec",
+      "module": "MBRS annual return file",
+      "keywords": [
+        "mbrs",
+        "annual return file",
+        "ar1",
+        "generate mbrs",
+        "annual return zip"
+      ],
+      "answer": {
+        "en": "ACE can prepare the MBRS filing file for a client and give it to you as a ZIP download.",
+        "ms": "ACE boleh menyediakan fail pemfailan MBRS bagi klien dan memberikannya sebagai muat turun ZIP."
+      },
+      "steps": {
+        "en": [
+          "Open Clients > the client > MBRS.",
+          "Choose ANNUAL RETURN FILING or FINANCIAL STATEMENT FILING and confirm \"Proceed\".",
+          "Fill in the form: type of submission, year and the disclosure answers.",
+          "Click PREVIEW to check, then GENERATE. A ZIP file is downloaded."
+        ],
+        "ms": [
+          "Buka Clients > klien > MBRS.",
+          "Pilih ANNUAL RETURN FILING atau FINANCIAL STATEMENT FILING dan sahkan Proceed.",
+          "Isi borang: jenis penyerahan, tahun dan jawapan pendedahan.",
+          "Klik PREVIEW untuk menyemak, kemudian GENERATE. Fail ZIP dimuat turun."
+        ]
+      },
+      "source": "ACE Interactive Journey · MBRS annual return file",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#mbrs-file"
+    },
+    {
+      "id": "assistants",
+      "role": "Cosec",
+      "module": "Assistants",
+      "keywords": [
+        "add assistant",
+        "assign assistant",
+        "allow rbo",
+        "assistant list",
+        "register assistant"
+      ],
+      "answer": {
+        "en": "A Cosec creates assistants and then chooses which clients each one can work on.",
+        "ms": "Cosec mencipta assistant dan kemudian memilih klien yang boleh dikerjakan oleh setiap assistant."
+      },
+      "steps": {
+        "en": [
+          "Click your name at the top right and choose ASSISTANT, then ADD ASSISTANT.",
+          "Fill in the name, email, status and remarks, then save.",
+          "To give a client an assistant, open the Client Listing and click ADD or VIEW in the Assistant column.",
+          "Tick the assistant. There is also an ALLOW RBO tick box for each one. Click SAVE."
+        ],
+        "ms": [
+          "Klik nama anda di penjuru kanan atas dan pilih ASSISTANT, kemudian ADD ASSISTANT.",
+          "Isi nama, e-mel, status dan catatan, kemudian simpan.",
+          "Untuk memberi klien seorang assistant, buka Client Listing dan klik ADD atau VIEW dalam lajur Assistant.",
+          "Tandakan assistant. Ada juga kotak ALLOW RBO untuk setiap assistant. Klik SAVE."
+        ]
+      },
+      "source": "ACE Interactive Journey · Assistants",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#assistants"
+    },
+    {
+      "id": "storeroom",
+      "role": "Cosec",
+      "module": "Storeroom",
+      "keywords": [
+        "storeroom",
+        "upload file",
+        "upload files",
+        "save as pdf",
+        "delete folder",
+        "recycle bin"
+      ],
+      "answer": {
+        "en": "Every client has a Storeroom for documents, with folders and a document date for each file.",
+        "ms": "Setiap klien mempunyai Storeroom untuk dokumen, dengan folder dan tarikh dokumen bagi setiap fail."
+      },
+      "steps": {
+        "en": [
+          "Open Clients > the client > Storeroom.",
+          "Click Browse (Ctrl+click for many files), set the Document Date and click UPLOAD FILES.",
+          "To keep a generated template, click SAVE AS PDF on the template page, type a name, pick the folder and click SAVE.",
+          "Each file has icons to share, edit, delete or see its details."
+        ],
+        "ms": [
+          "Buka Clients > klien > Storeroom.",
+          "Klik Browse (Ctrl+klik untuk banyak fail), tetapkan Document Date dan klik UPLOAD FILES.",
+          "Untuk menyimpan template yang dijana, klik SAVE AS PDF pada halaman template, taip nama, pilih folder dan klik SAVE.",
+          "Folder yang masih mengandungi dokumen tidak boleh dipadam."
+        ]
+      },
+      "source": "ACE Interactive Journey · Storeroom",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#storeroom"
+    },
+    {
+      "id": "tasks-reminders",
+      "role": "Cosec",
+      "module": "Tasks and reminders",
+      "keywords": [
+        "create task",
+        "task reminder",
+        "add reminder",
+        "mark as complete",
+        "task remarks",
+        "reminders"
+      ],
+      "answer": {
+        "en": "Tasks help a Firm, Cosec or Director keep track of things that must be done. Some are created by the system and some you add yourself.",
+        "ms": "Tugasan ialah senarai kerja anda sendiri dalam ACE. Setiap tugasan PENDING atau COMPLETED dan mempunyai tarikh akhir."
+      },
+      "steps": {
+        "en": [
+          "Go to Tasks and click CREATE TASK.",
+          "Pick the client, then type a subject, description and deadline.",
+          "Add reminders: choose the date and time, and tick Internal Messaging or Email. Use ADD ANOTHER REMINDER for more.",
+          "Optional: upload a file, or tick \"Attach Template To This Task\".",
+          "Open a task later to EDIT DEADLINE, add a remark, or click MARK AS COMPLETE. A new remark shows in the list under Latest Remark."
+        ],
+        "ms": [
+          "Pergi ke Tasks dan klik CREATE TASK.",
+          "Pilih klien, kemudian taip subjek, huraian dan tarikh akhir.",
+          "Tambah peringatan: pilih tarikh dan masa, dan tandakan Internal Messaging atau Email. Guna ADD ANOTHER REMINDER untuk lebih banyak.",
+          "Pilihan: muat naik fail, atau tandakan Attach Template To This Task.",
+          "Buka tugasan kemudian untuk EDIT DEADLINE, tambah remark atau klik MARK AS COMPLETE."
+        ]
+      },
+      "source": "ACE Interactive Journey · Tasks and reminders",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#tasks"
+    },
+    {
+      "id": "client-templates",
+      "role": "Cosec",
+      "module": "Templates for a client",
+      "keywords": [
+        "template",
+        "templates",
+        "client templates",
+        "duplicate template",
+        "edit template",
+        "placeholder",
+        "refresh preview"
+      ],
+      "answer": {
+        "en": "Each client has its own Templates page. It lists the templates that the client's Business Plan allows, grouped by category, so you can fill one in and produce a document for that company.",
+        "ms": "Setiap klien ada halaman Templates sendiri. Ia menyenaraikan template yang dibenarkan oleh Business Plan klien itu, dikumpulkan mengikut kategori."
+      },
+      "steps": {
+        "en": [
+          "Open Clients and choose the client.",
+          "Click Templates in the Client Menu.",
+          "Pick a category and click the template you need.",
+          "Fill in the Manual Data Entry fields on the left, and tick the directors who will sign.",
+          "Click REFRESH PREVIEW to see the finished document.",
+          "Use Save, Download or Print, or click REQUEST SIGNATURE to ask the directors to sign."
+        ],
+        "ms": [
+          "Buka Clients dan pilih klien.",
+          "Klik Templates dalam Client Menu.",
+          "Pilih kategori dan klik template yang diperlukan.",
+          "Isi ruang Manual Data Entry di kiri, dan tandakan pengarah yang akan menandatangan.",
+          "Klik REFRESH PREVIEW untuk melihat dokumen siap.",
+          "Guna Save, Download atau Print, atau klik REQUEST SIGNATURE untuk meminta pengarah menandatangan."
+        ]
+      },
+      "source": "ACE Interactive Journey · Templates for a client",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#client-templates"
+    },
+    {
+      "id": "register-members",
+      "role": "Cosec",
+      "module": "Register of Members",
+      "keywords": [
+        "register of members",
+        "members register",
+        "generate register",
+        "dividend voucher",
+        "shareholders"
+      ],
+      "answer": {
+        "en": "The Register of Members is where a client's shareholders and their shares are kept. All the share actions start from this page.",
+        "ms": "Register of Members ialah tempat pemegang saham klien dan saham mereka disimpan. Semua tindakan saham bermula dari halaman ini."
+      },
+      "steps": {
+        "en": [
+          "ADD PERSON, ADD ENTITY and ADD CLIENT add a member from the Library, a company, or another client",
+          "SHARES TRANSACTIONS shows the allotments and lets you create a new one",
+          "SHARES TYPE lists the share classes and lets you add a new one",
+          "DIVIDEND VOUCHERS and GENERATE REGISTER (choose Without Ceased or With Ceased) produce the documents",
+          "Each member shows ordinary shares, percentages and the total. A new column appears for every share type you add, for example Preference Shares",
+          "Open a member, then a share certificate, to transfer or reduce shares or to generate a certificate"
+        ],
+        "ms": [
+          "ADD PERSON, ADD ENTITY dan ADD CLIENT menambah ahli daripada Library, syarikat atau klien lain.",
+          "SHARES TRANSACTIONS menunjukkan peruntukan dan membolehkan anda mencipta yang baharu.",
+          "SHARES TYPE menyenaraikan kelas saham dan membolehkan anda menambah yang baharu.",
+          "DIVIDEND VOUCHERS dan GENERATE REGISTER (pilih Without Ceased atau With Ceased) menghasilkan dokumen.",
+          "Buka ahli, kemudian sijil saham, untuk memindah, mengurang atau menjana sijil."
+        ]
+      },
+      "source": "ACE Interactive Journey · Register of Members",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#register-members"
+    },
+    {
+      "id": "e-kyc",
+      "role": "Cosec / Assistant",
+      "module": "e-KYC",
+      "keywords": [
+        "e-kyc",
+        "ekyc",
+        "kyc",
+        "aml",
+        "pep",
+        "identity check",
+        "mykad verification"
+      ],
+      "answer": {
+        "en": "A Cosec or Assistant can buy an e-KYC check, an AML/PEP report, or both for a person in the Library. After payment, the person verifies through an emailed link, or the report is generated for you to download.",
+        "ms": "Cosec atau Assistant boleh membeli semakan e-KYC (RM 5.00) atau laporan AML/PEP (RM 50.00) bagi seseorang dalam Library, tanpa dokumen kertas."
+      },
+      "steps": {
+        "en": [
+          "Log in as a Cosec or Assistant user.",
+          "Click Library on the sidebar, then People, and choose the person.",
+          "Click Request e-KYC, Request AML/PEP, or both. Each click adds an item to your e-KYC cart.",
+          "Click e-KYC on the sidebar to see your cart. Use the trash icon to remove an item.",
+          "Click Proceed to complete payment.",
+          "For e-KYC, the person opens the emailed link on a phone and verifies their MyKad or Passport."
+        ],
+        "ms": [
+          "Log masuk sebagai Cosec atau Assistant.",
+          "Klik Library, kemudian People, dan pilih orang itu.",
+          "Klik Request e-KYC, Request AML/PEP, atau kedua-duanya. Setiap klik menambah satu item ke troli e-KYC.",
+          "Klik e-KYC pada bar sisi untuk melihat troli, kemudian Proceed untuk membayar.",
+          "Untuk e-KYC, orang itu membuka pautan dalam e-mel pada telefon dan mengesahkan MyKad atau pasport. Untuk AML/PEP, tunggu keputusan dan klik butang PDF.",
+          "Nama dan nombor MyKad dalam ACE mesti sepadan tepat, atau semakan gagal. PDF disimpan 30 hari, jadi simpan ke Storeroom dahulu."
+        ]
+      },
+      "source": "ACE Interactive Journey · e-KYC",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/modules/e-kyc"
+    },
+    {
+      "id": "template-editor",
+      "role": "Cosec",
+      "module": "Template Editor",
+      "keywords": [
+        "template editor",
+        "word editor",
+        "tags",
+        "insert tag",
+        "insert placeholder"
+      ],
+      "answer": {
+        "en": "Tags are the blanks that ACE fills in for each client. You pick them from the list on the left side of the editor.",
+        "ms": "ACE ada editor template baharu gaya Word, digunakan sejak 23 Mei 2026. Tag ialah ruang kosong yang diisi ACE bagi setiap klien."
+      },
+      "steps": {
+        "en": [
+          "Open the editor. The template tags are listed on the left side of the screen.",
+          "Place your cursor in the template where the tag should go.",
+          "Click the triangle beside a group of similar tags to open the group.",
+          "Click the tag you want. It is pasted at your cursor."
+        ],
+        "ms": [
+          "Buka editor. Tag template disenaraikan di sebelah kiri skrin.",
+          "Letakkan kursor di tempat tag patut berada.",
+          "Klik segi tiga di sebelah kumpulan tag untuk membukanya.",
+          "Klik tag yang anda mahu. Ia ditampal pada kursor.",
+          "Editor menampal tag sebagai {[string]}. Ia menjadi [[string]] selepas disimpan dan dibuka semula."
+        ]
+      },
+      "source": "ACE Interactive Journey · Template Editor",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/modules/template-editor"
+    },
+    {
+      "id": "gamification",
+      "role": "All users",
+      "module": "Gamification",
+      "keywords": [
+        "gamification",
+        "missions",
+        "mission",
+        "renewal discount",
+        "rewards"
+      ],
+      "answer": {
+        "en": "There are 15 missions, each needing a minimum number of actions in ACE. They cover things like setting up assistants, migrating clients, generating documents and subscribing to add-ons.",
+        "ms": "ACE memberi ganjaran apabila anda menggunakannya. Siapkan misi dan anda boleh menebus diskaun bagi pembaharuan langganan seterusnya."
+      },
+      "steps": {
+        "en": [
+          "Examples: migrate 10 clients, create 5 own templates, enable 10 director logins",
+          "Document missions: 10 share certificates, 10 CTC documents, 10 AR zip files",
+          "Growth missions: buy 10 SSM MyData documents, incorporate 10 companies, list 10 clients in EzOpt, buy 5 clients from EzOpt",
+          "Subscription missions: Iris, e-Invoice and a payment gateway"
+        ],
+        "ms": [
+          "Terdapat 15 misi, masing-masing memerlukan bilangan tindakan minimum dalam ACE.",
+          "Contoh: pindahkan 10 klien, cipta 5 template sendiri, aktifkan 10 log masuk pengarah.",
+          "Misi dokumen: 10 sijil saham, 10 dokumen CTC, 10 fail AR zip.",
+          "Sesetengah misi mesti dilakukan oleh Cosec atau assistant."
+        ]
+      },
+      "source": "ACE Interactive Journey · Gamification",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/modules/gamification"
+    },
+    {
+      "id": "e-invoice",
+      "role": "Firm / Director / Invoice Admin",
+      "module": "e-Invoice",
+      "keywords": [
+        "e-invoice",
+        "einvoice",
+        "invoice",
+        "fiuu",
+        "credit note",
+        "lhdn"
+      ],
+      "answer": {
+        "en": "A firm user fills in the firm's billing and bank details, picks a monthly package, and pays to activate e-Invoice. After payment, the firm must wait for whitelisting before it can be used.",
+        "ms": "e-Invoice diaktifkan dengan melanggan pakej bulanan. Selepas bayaran, anda mesti menunggu penyenaraian putih (whitelisting) sebelum ia boleh digunakan."
+      },
+      "steps": {
+        "en": [
+          "Log in as Firm, open Firm Profile, click EDIT, fill in the billing address, then click SAVE DETAILS.",
+          "Choose E-INVOICE from the menu, open Setting, enter the firm's bank details, and click Update.",
+          "Back on the E-Invoice page, click Subscribe, enter your MSIC code, pick a package, and click Subscribe.",
+          "Open the payment email and click Pay Now. The subscription shows PENDING until you pay.",
+          "After payment, follow the link on the success page. Whitelisting can take 1 to 2 days or longer.",
+          "When the status shows ACTIVE, your invoice quota appears on the firm dashboard."
+        ],
+        "ms": [
+          "Firm: buka Firm Profile > EDIT, isi alamat bil, kemudian di menu E-INVOICE buka Setting dan masukkan butiran bank.",
+          "Pada halaman E-Invoice klik Subscribe, masukkan kod MSIC, pilih pakej dan klik Subscribe.",
+          "Buka e-mel bayaran dan klik Pay Now. Langganan menunjukkan PENDING sehingga anda membayar.",
+          "Penyenaraian putih boleh mengambil 1 hingga 2 hari atau lebih. Apabila status ACTIVE, kuota invois muncul.",
+          "Anda boleh mengeluarkan invois dengan atau tanpa akaun FIUU. Dengan FIUU, pelanggan menerima pautan bayaran."
+        ]
+      },
+      "source": "ACE Interactive Journey · e-Invoice",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/modules/e-invoice"
+    },
+    {
+      "id": "ezopt",
+      "role": "Firm / Cosec",
+      "module": "EzOpt",
+      "keywords": [
+        "ezopt",
+        "marketplace",
+        "list for sale",
+        "transfer client",
+        "buy client",
+        "ezopt cart",
+        "nda"
+      ],
+      "answer": {
+        "en": "After payment, the selling firm uploads documents and finalises the transfer. The designated Cosec then accepts the client and finishes onboarding.",
+        "ms": "EzOpt ialah ciri ACE untuk memindahkan klien dari satu firma ke firma lain. Ia menyokong firma yang melepaskan klien dan firma yang mengambil alih."
+      },
+      "steps": {
+        "en": [
+          "The buyer firm waits for the selling firm to upload the required documents.",
+          "The selling firm uploads the required files.",
+          "The selling firm clicks FINALIZE TRANSFER, then YES, PROCEED! in the pop-up to confirm.",
+          "The buying firm and the designated Cosec are notified that the transfer succeeded.",
+          "The designated Cosec goes to the Clients index and clicks TRANSFER REQUESTS.",
+          "The Cosec accepts the transfer and completes onboarding. The client then shows in their client index."
+        ],
+        "ms": [
+          "Untuk menjual: buka Clients, klik klien, klik LIST FOR SALE, dan isi Offer Price, Start Date dan End Date.",
+          "Untuk membeli: buka tab EZOPT, lihat senarai (ikut Bandar dan Poskod), dan tandatangani NDA sekali sahaja.",
+          "Beli seorang dengan I'M INTERESTED, atau banyak dengan ADD TO CART dan CHECK OUT. Pilih Cosec yang ditetapkan.",
+          "Selepas bayaran, firma penjual memuat naik dokumen dan klik FINALIZE TRANSFER.",
+          "Cosec yang ditetapkan klik TRANSFER REQUESTS, menerima pemindahan dan melengkapkan onboarding."
+        ]
+      },
+      "source": "ACE Interactive Journey · EzOpt",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/modules/ezopt"
+    },
+    {
+      "id": "mydata",
+      "role": "Cosec",
+      "module": "MyData SSM",
+      "keywords": [
+        "mydata",
+        "ssm documents",
+        "buy ssm",
+        "ssm products",
+        "company profile document"
+      ],
+      "answer": {
+        "en": "Pick a client, add SSM products to a cart, pay, and then collect the document from your purchases.",
+        "ms": "ACE bekerjasama dengan MYDATA SSM supaya anda boleh mencari dan membeli maklumat syarikat berdaftar SSM dalam ACE."
+      },
+      "steps": {
+        "en": [
+          "Log in to ACE as a Cosec and click the MyData SSM module in the left sidebar.",
+          "Pick one of your clients to see the products available for that client.",
+          "Add the documents you want to the cart, then open the cart with the icon at the top left of the products page.",
+          "On the cart page click Checkout to go to the payment page.",
+          "After paying, go to Purchases / Orders under Features and open the purchase.",
+          "In the Transaction Status section, download the document straight away or save it to your client's storeroom."
+        ],
+        "ms": [
+          "Log masuk sebagai Cosec dan klik modul MyData SSM di bar sisi kiri.",
+          "Pilih salah seorang klien anda untuk melihat produk yang tersedia.",
+          "Tambah dokumen ke troli, kemudian buka troli dan klik Checkout.",
+          "Selepas membayar, buka Purchases / Orders di bawah Features dan buka pembelian itu.",
+          "Dalam Transaction Status, muat turun dokumen atau simpan ke Storeroom klien. Jika gagal, klik Retry Processing."
+        ]
+      },
+      "source": "ACE Interactive Journey · MyData SSM",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/modules/mydata"
+    },
+    {
+      "id": "director-dashboard",
+      "role": "Director",
+      "module": "Director dashboard",
+      "keywords": [
+        "director dashboard",
+        "pending tasks",
+        "approve reject",
+        "directorship",
+        "director profile",
+        "sign document"
+      ],
+      "answer": {
+        "en": "Your dashboard shows your pending tasks, your directorships and the tasks nearing their deadline. A document sent for your signature arrives as a task called New Signature Request.",
+        "ms": "Dashboard anda menunjukkan tugasan tertunda, jawatan pengarah anda dan tugasan yang hampir tarikh akhir. Dokumen yang dihantar untuk tandatangan anda tiba sebagai tugasan bernama New Signature Request."
+      },
+      "steps": {
+        "en": [
+          "Activate your account and complete your profile.",
+          "Open your dashboard and check Pending Tasks.",
+          "Open the task New Signature Request and read the document.",
+          "Click APPROVE or REJECT, choose a saved signature and click SIGN DOCUMENT.",
+          "Save your signature first under Director Profile > Signature if you have not done so."
+        ],
+        "ms": [
+          "Aktifkan akaun dan lengkapkan profil anda.",
+          "Buka dashboard dan semak Pending Tasks.",
+          "Buka tugasan New Signature Request dan baca dokumen itu.",
+          "Klik APPROVE atau REJECT, pilih tandatangan tersimpan dan klik SIGN DOCUMENT.",
+          "Simpan tandatangan anda dahulu di bawah Director Profile > Signature jika belum."
+        ]
+      },
+      "source": "ACE Interactive Journey · Director dashboard",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/roles/director"
+    },
+    {
+      "id": "firm-dashboard",
+      "role": "Firm",
+      "module": "Firm dashboard and Cosec list",
+      "keywords": [
+        "dashboard totals",
+        "total cosec",
+        "cosec list",
+        "cosec listing",
+        "firm dashboard",
+        "payment history",
+        "firm profile"
+      ],
+      "answer": {
+        "en": "The Firm dashboard shows the total Cosecs, clients and assistants registered (newer versions also show unread messages and pending tasks). The Cosec page lists every Cosec under the firm with their status, clients and package.",
+        "ms": "Dashboard Firm menunjukkan jumlah Cosec, klien dan assistant yang berdaftar (versi baharu turut menunjukkan mesej belum dibaca dan tugasan tertunda). Halaman Cosec menyenaraikan setiap Cosec di bawah firma dengan status, klien dan pakej mereka."
+      },
+      "steps": {
+        "en": [
+          "Open the Firm dashboard for the totals of Cosecs, clients and assistants.",
+          "Open COSEC > COSEC LISTING to see each Cosec name, status, email, identification, total clients and package.",
+          "Select a row to open the Cosec profile.",
+          "Open your name > Firm Profile to edit the firm details. Newer versions also show Payment History and FIUU Account."
+        ],
+        "ms": [
+          "Buka dashboard Firm untuk jumlah Cosec, klien dan assistant.",
+          "Buka COSEC > COSEC LISTING untuk melihat nama, status, e-mel, pengenalan, jumlah klien dan pakej setiap Cosec.",
+          "Pilih satu baris untuk membuka profil Cosec.",
+          "Buka nama anda > Firm Profile untuk mengedit butiran firma. Versi baharu juga menunjukkan Payment History dan FIUU Account."
+        ]
+      },
+      "source": "ACE Interactive Journey · Firm dashboard and Cosec list",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/roles/firm"
+    },
+    {
+      "id": "whats-new",
+      "role": "All users",
+      "module": "What's new in ACE",
+      "keywords": [
+        "what is new",
+        "what's new",
+        "latest version",
+        "new version",
+        "new features",
+        "version 2.5"
+      ],
+      "answer": {
+        "en": "Newer ACE screens (version 2.5.0 is shown in the footer) look different from the older demo recordings. These are the changes seen, and the steps work the same way.",
+        "ms": "Skrin ACE yang lebih baharu (versi 2.5.0 ditunjukkan di kaki halaman) berbeza daripada rakaman demo lama. Langkahnya berfungsi dengan cara yang sama."
+      },
+      "steps": {
+        "en": [
+          "Client Listing: a Filter FYE by Month filter, an e-invoice column and a progress badge at the top right",
+          "New import buttons: IMPORT MBRS, IMPORT SECTION 14 and IMPORT EXCEL, plus ASSIGN ASSISTANT and ASSIGN NEW CLIENTS",
+          "Left menu: MYDATA SSM, IRIS and E-INVOICE (and EZOPT for a Firm)",
+          "Business Plans now have a price, and it is required. The Firm user menu also has Payment History and FIUU Account",
+          "Share certificates: choose the signatories, which are your own signature and at most 2 directors",
+          "Register of Members: an extra column for each share type"
+        ],
+        "ms": [
+          "Client Listing: penapis Filter FYE by Month, lajur e-invoice dan lencana kemajuan di penjuru kanan atas.",
+          "Butang import baharu: IMPORT MBRS, IMPORT SECTION 14 dan IMPORT EXCEL, serta ASSIGN ASSISTANT dan ASSIGN NEW CLIENTS.",
+          "Menu kiri: MYDATA SSM, IRIS dan E-INVOICE (dan EZOPT untuk Firm).",
+          "Business Plan kini ada harga dan ia diperlukan. Menu pengguna Firm turut ada Payment History dan FIUU Account.",
+          "Sijil saham: pilih penandatangan, iaitu tandatangan anda dan paling banyak 2 pengarah."
+        ]
+      },
+      "source": "ACE Interactive Journey · What's new in ACE",
+      "lastUpdated": {
+        "en": "Summarised from ACE Help and the ACE demo videos",
+        "ms": "Diringkaskan daripada ACE Help dan video demo ACE"
+      },
+      "guideUrl": "/general-info#whats-new"
+    }
+  ],
+  "suggestedQuestions": {
+    "en": [
+      "How do I add a new firm?",
+      "How do I manage company records?",
+      "How do I submit documents?",
+      "How do I approve a task?",
+      "What can each ACE role do?"
+    ],
+    "ms": [
+      "Bagaimana saya menambah firma baharu?",
+      "Bagaimana saya mengurus rekod syarikat?",
+      "Bagaimana saya menghantar dokumen?",
+      "Bagaimana saya meluluskan tugasan?",
+      "Apakah fungsi setiap peranan ACE?"
+    ]
+  },
+  "chatLabels": {
+    "en": {
+      "subtitle": "How can I help you today?",
+      "notice": "Intelligent prototype · not connected to live ACE",
+      "customer": "Customer",
+      "staff": "Staff",
+      "staffLocked": "Staff mode requires authenticated ACE access",
+      "staffBody": "Internal troubleshooting and operational guides are protected. Authentication is not connected in this frontend prototype.",
+      "backToCustomer": "Return to Customer mode",
+      "suggestions": "Suggested questions",
+      "placeholder": "Ask me anything about ACE...",
+      "askLabel": "Ask a question about ACE",
+      "source": "Source",
+      "updated": "Last updated",
+      "related": "View related guide",
+      "followUp": "Follow-up answer",
+      "helpful": "Helpful",
+      "notHelpful": "Not Helpful",
+      "feedbackThanks": "Thanks for your feedback.",
+      "contact": "Contact support",
+      "clear": "Clear",
+      "welcome": "Hi! 👋 I'm ACE AI Assistant. I can help you understand and navigate the ACE system. Ask me anything about Firm, Cosec, Assistant or Director processes.",
+      "fallback": "I could not find a sufficiently clear or approved answer in this prototype knowledge source. I will not invent a procedure. Try mentioning your ACE role and the feature you are using, or contact support.",
+      "support": "Support handoff is not connected in this frontend prototype. In the intended product, this action would securely send the conversation and relevant context to an authorised ACE support channel."
+    },
+    "ms": {
+      "subtitle": "Bagaimana saya boleh membantu anda?",
+      "notice": "Prototaip pintar · tidak disambung kepada ACE langsung",
+      "customer": "Pelanggan",
+      "staff": "Staf",
+      "staffLocked": "Mod staf memerlukan akses ACE yang disahkan",
+      "staffBody": "Panduan penyelesaian masalah dan operasi dalaman dilindungi. Pengesahan tidak disambung dalam prototaip frontend ini.",
+      "backToCustomer": "Kembali ke mod Pelanggan",
+      "suggestions": "Soalan cadangan",
+      "placeholder": "Tanya apa sahaja tentang ACE...",
+      "askLabel": "Tanya soalan tentang ACE",
+      "source": "Sumber",
+      "updated": "Kemas kini terakhir",
+      "related": "Lihat panduan berkaitan",
+      "followUp": "Jawapan susulan",
+      "helpful": "Membantu",
+      "notHelpful": "Tidak Membantu",
+      "feedbackThanks": "Terima kasih atas maklum balas anda.",
+      "contact": "Hubungi sokongan",
+      "clear": "Padam",
+      "welcome": "Hai! 👋 Saya ACE AI Assistant. Saya boleh membantu anda memahami dan menggunakan sistem ACE. Tanya saya tentang proses Firm, Cosec, Assistant atau Director.",
+      "fallback": "Saya tidak menemui jawapan yang cukup jelas atau diluluskan dalam sumber pengetahuan prototaip ini. Saya tidak akan mereka prosedur. Cuba nyatakan peranan ACE dan fungsi yang anda gunakan, atau hubungi sokongan.",
+      "support": "Penyerahan kepada sokongan tidak disambung dalam prototaip frontend ini. Dalam produk sebenar, tindakan ini akan menghantar perbualan dan konteks berkaitan secara selamat kepada saluran sokongan ACE yang dibenarkan."
+    }
+  }
+}

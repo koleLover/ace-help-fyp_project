@@ -1,0 +1,33 @@
+{
+  "roles": [
+    {
+      "name": "As a Firm owner",
+      "color": "green",
+      "steps": [
+        "Verify your account",
+        "Complete your firm profile",
+        "Set up your Cosec login",
+        "Set up a business plan for your clients",
+        "Check the firm's revenue projections"
+      ]
+    },
+    {
+      "name": "As a Cosec",
+      "color": "blue",
+      "steps": [
+        "Activate your account after the firm owner's setup",
+        "Complete your profile",
+        "Add your first client",
+        "Add your assistants and assign clients to them"
+      ]
+    },
+    {
+      "name": "As a Cosec assistant",
+      "color": "amber",
+      "steps": [
+        "Activate your account",
+        "Manage the clients assigned by your Cosec"
+      ]
+    }
+  ]
+}

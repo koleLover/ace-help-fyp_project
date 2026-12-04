@@ -1,0 +1,607 @@
+[
+  {
+    "slug": "firm",
+    "name": "Firm",
+    "eyebrow": "Firm administration",
+    "phrase": "Manage your firm with confidence.",
+    "description": "Manage Cosec accounts, clients or groups and subscriptions, and view the firm's tasks.",
+    "intro": "Discover how Firm-level tools connect your people, client portfolio, subscriptions and daily operations.",
+    "accent": "#1766d5",
+    "pale": "#e9f2ff",
+    "capabilities": [
+      {
+        "icon": "users",
+        "label": "Accounts"
+      },
+      {
+        "icon": "building",
+        "label": "Clients"
+      },
+      {
+        "icon": "subscription",
+        "label": "Subscriptions"
+      },
+      {
+        "icon": "tasks",
+        "label": "Tasks"
+      }
+    ],
+    "responsibilities": [
+      {
+        "icon": "users",
+        "title": "Manage Cosec Accounts",
+        "description": "Register and organise Cosec access under the firm account where supported.",
+        "topic": "creating-account"
+      },
+      {
+        "icon": "people",
+        "title": "Manage Clients and Groups",
+        "description": "View the firm client portfolio and organise clients into useful groups.",
+        "detail": {
+          "summary": "As a Firm user you can see the list of clients registered under the Cosecs your firm created. You can also sort clients into groups. Groups matter because they decide billing and which templates a client can use.",
+          "points": [
+            "View the Clients list, which shows Client Name, Registration Number, Financial Year-End, Cosec and Membership",
+            "Use Groups to sort clients for billing and to apply the right set of templates",
+            "Offer different services and charge different fees to different groups",
+            "Rename the default PRIMARY GROUP and change which templates it includes",
+            "Create more groups with Create A New Group, and change them with Edit Group Details and Categories"
+          ],
+          "note": "A client can use a template only if they belong to a group that has that template attached. Newer versions call these Business Plans."
+        }
+      },
+      {
+        "icon": "subscription",
+        "title": "Manage Subscriptions",
+        "description": "Review subscription options, registration, and renewal information.",
+        "topic": "packages"
+      },
+      {
+        "icon": "tasks",
+        "title": "View Tasks",
+        "description": "See the tasks under your firm in the Task Listing.",
+        "detail": {
+          "summary": "As a Firm, you can **view** the Task Listing. Creating and updating tasks is done by the Cosec.",
+          "points": [
+            "Open **Tasks** to see the Task Listing for your firm",
+            "Each task shows a status of PENDING or COMPLETED, and a deadline",
+            "Filter the list by Cosec or by client, and choose how many tasks to show per page"
+          ],
+          "note": "Firm users can only view the Task Listing. They cannot create, edit or complete tasks."
+        }
+      },
+      {
+        "icon": "layers",
+        "title": "Business Plans",
+        "description": "Create plans with a name, price and remarks. Group templates into categories and attach them. The plan decides which templates a client can use.",
+        "topic": "business-plans"
+      },
+      {
+        "icon": "users",
+        "title": "Cosec List",
+        "description": "See every Cosec under the firm with their status, clients and package. Open a Cosec to view the profile.",
+        "topic": "creating-account",
+        "detail": {
+          "summary": "The Cosec page lists every Cosec registered under your firm. It lets you see at a glance who is active and how many clients each Cosec has. Selecting a row opens more details about that Cosec.",
+          "points": [
+            "See each Cosec's name, status (active or inactive), email address and identification",
+            "See the total number of clients, the package and the firm",
+            "Select a row to open the Cosec profile for more details",
+            "Add a Cosec through the separate Register A New Cosec article under Subscription"
+          ]
+        }
+      },
+      {
+        "icon": "subscription",
+        "title": "Firm Profile",
+        "description": "Edit the firm details and address.",
+        "topic": "edit-profile"
+      },
+      {
+        "icon": "subscription",
+        "title": "e-Invoice and Payments",
+        "description": "Subscribe to e-Invoice, set up the FIUU Account and see Payment History.",
+        "detail": {
+          "summary": "Manage e-Invoice, the FIUU Account and payments in one place.",
+          "points": [
+            "**E-INVOICE** menu: subscribe, set up your invoice settings and issue e-Invoices for your clients",
+            "**FIUU ACCOUNT** menu: fill in the form so your clients can pay invoices online (optional)",
+            "**Payment History**: see the payments made for the firm (shown in newer versions)"
+          ],
+          "note": "The FIUU ACCOUNT menu appears once your e-Invoice subscription is active."
+        }
+      },
+      {
+        "icon": "check",
+        "title": "Dashboard Totals",
+        "description": "See the total Cosecs, clients and assistants registered, plus unread messages and pending tasks.",
+        "detail": {
+          "summary": "The Firm dashboard is the first screen after you log in. It gives a quick count of how big your firm account is, so you do not have to open each list to find out.",
+          "points": [
+            "Total Cosecs registered under the firm",
+            "Total clients registered",
+            "Total assistants registered",
+            "Newer versions also show unread messages and pending tasks",
+            "Use the Inbox in the left menu for internal messages and system notifications"
+          ],
+          "note": "These are the counts shown on the Firm dashboard."
+        }
+      }
+    ],
+    "workflow": [
+      {
+        "icon": "subscription",
+        "title": "Set Up the Firm",
+        "description": "Choose a subscription package and register your Cosec accounts."
+      },
+      {
+        "icon": "people",
+        "title": "Organise Clients",
+        "description": "View the firm's clients and organise them into groups."
+      },
+      {
+        "icon": "tasks",
+        "title": "Monitor Progress",
+        "description": "Follow tasks and dashboard totals to keep work moving."
+      }
+    ],
+    "note": "The Firm area covers subscriptions, Cosec, clients, groups, templates, and tasks.",
+    "guideUrl": "https://help.blazetech.my/docs/firm-user/"
+  },
+  {
+    "slug": "cosec",
+    "name": "Cosec",
+    "eyebrow": "Company secretarial work",
+    "phrase": "Keep company records organised.",
+    "description": "Manage client and company records, statutory registers, documents, filings, and compliance-related tasks where supported.",
+    "intro": "Move from client information to registers, documents, and follow-up tasks with a structured company-secretarial view.",
+    "accent": "#5b55d9",
+    "pale": "#efefff",
+    "capabilities": [
+      {
+        "icon": "building",
+        "label": "Records"
+      },
+      {
+        "icon": "book",
+        "label": "Registers"
+      },
+      {
+        "icon": "document",
+        "label": "Documents"
+      },
+      {
+        "icon": "shield",
+        "label": "Compliance"
+      }
+    ],
+    "responsibilities": [
+      {
+        "icon": "folder",
+        "title": "Client and Company Records",
+        "description": "Add and maintain client information available to your Cosec account.",
+        "detail": {
+          "summary": "The Cosec is the main ACE user and manages their own clients. You can add clients, search the client list, and open a client to see or update its details. Keeping these records correct matters because the rest of the client's work in ACE starts from them.",
+          "points": [
+            "See all your clients on the Clients page and find one with the filter box at the top left",
+            "Click a client's row to open it. The Client Menu shows Client Information, such as nature of business, registered address and business address",
+            "Use the ADD CLIENT button to create a client. Bulk import is supported, but only with Excel files",
+            "Keep a reusable Library of People, Entities and Auditors to pick from when you fill in registers",
+            "Appoint a client's auditor from the Auditors page in the Client Menu"
+          ],
+          "steps": [
+            "Go to Clients and click ADD CLIENT",
+            "Fill in the form. All fields are compulsory unless stated otherwise, for example Foreign ID No. is optional",
+            "Click ADD. You return to the client listing",
+            "To change a client, click its row, scroll to the bottom of Client Details, click Edit, change the details, then click Update (Back cancels)"
+          ],
+          "note": "Check Current Financial Year End before you submit a new client, because a new task is created from that date. You can pick at most 3 MSIC codes."
+        }
+      },
+      {
+        "icon": "book",
+        "title": "Statutory Registers",
+        "description": "Work with documented registers for members, directors, charges, and more.",
+        "detail": {
+          "summary": "The Client Menu holds every register you keep for a client: Members, Substantial Shareholdings, Beneficial Owners, Directors, Managers and Charges. Add and update entries, then produce a PDF of the register. All of a company's statutory records stay in one place.",
+          "points": [
+            "Members: register individuals and entities, record Shares Transaction, Shares Type, Dividend Voucher and Shares Allotment, then Generate Register",
+            "Substantial Shareholdings: lists members holding 5% or more, so smaller shareholders do not appear",
+            "Directors: Add Director, pick a name from the Library and fill in the New Director form. To cease a director, enter Date Ceased under DIRECTORSHIP INFORMATION",
+            "Managers: Add Manager. Only directors can be managers",
+            "Beneficial Owners: click UPDATE on a share certificate, or ADD PERSON AS BO (w/o Shares) if the button shows",
+            "Charges: Add Charge or EDIT. Fill the discharge fields only once the charge is released"
+          ],
+          "steps": [
+            "Open the register from the Client Menu",
+            "Click Generate Register (it shows once there is at least one entry)",
+            "Choose Without Ceased or With Ceased",
+            "The PDF opens in a new window. Download it to your computer"
+          ],
+          "note": "Archiving a charge locks it, so it can no longer be edited. RESET on a beneficial owner removes all its information and deletes the uploaded documents."
+        }
+      },
+      {
+        "icon": "document",
+        "title": "Documents and Filings",
+        "description": "Use templates and the client storeroom to keep supported records organised.",
+        "detail": {
+          "summary": "Templates create the PDFs you need, such as SSM Annual Returns. The client Storeroom keeps them in folders. As a Cosec you have full Storeroom access, so you can save and organise every document in one place.",
+          "points": [
+            "Templates: pick one under Templates in the Client Menu, fill in the manual fields and click REFRESH PREVIEW",
+            "Export to Google Drive, Download or Print, or click Save to keep it in the client's Storeroom",
+            "Master templates: click DUPLICATE, then EDIT your own copy",
+            "Folders: + ADD FOLDER to create, the pencil icon to rename, the arrow icon to move",
+            "Files: upload with Browse and UPLOAD FILES, or make a Certified True Copy (CTC) of a PDF",
+            "Deleted files go to the Recycle Bin. Click the Restore icon to bring them back"
+          ],
+          "steps": [
+            "Open the client, click Templates and select a template",
+            "Fill in the blank fields on the left and click REFRESH PREVIEW",
+            "Click Save, rename the file if needed, choose the folder and click Save"
+          ],
+          "note": "Master templates cannot be edited directly, so duplicate them first. A folder must be empty before you delete it. CTC works on PDF files only. Files in the Recycle Bin are deleted permanently after 14 days."
+        }
+      },
+      {
+        "icon": "person",
+        "title": "Signature and CTC Stamp",
+        "description": "Draw or upload a signature, and create dated CTC signatures for certified true copies.",
+        "topic": "signatures"
+      },
+      {
+        "icon": "building",
+        "title": "Adding Clients",
+        "description": "Add a client by hand or import with MBRS, Section 14 or Excel files.",
+        "topic": "add-clients"
+      },
+      {
+        "icon": "document",
+        "title": "Shares and Certificates",
+        "description": "Run allotments, transfers and reductions in a draft-then-process flow, then generate certificates.",
+        "topic": "share-transfer"
+      },
+      {
+        "icon": "send",
+        "title": "Director e-Signature",
+        "description": "Fill a template, tick the directors and request their signatures online.",
+        "topic": "esign"
+      },
+      {
+        "icon": "tasks",
+        "title": "Tasks and Reminders",
+        "description": "Create tasks with several email or in-app reminders, remarks and attached templates.",
+        "topic": "tasks"
+      },
+      {
+        "icon": "users",
+        "title": "Assistants",
+        "description": "Add assistants and choose which clients each one works on.",
+        "topic": "assistants"
+      },
+      {
+        "icon": "clipboard",
+        "title": "Templates for Clients",
+        "description": "Open a client's Templates page, fill in a template, and download, print or send it for signing.",
+        "detail": {
+          "summary": "Each client has its own Templates page. It lists the templates that the client's Business Plan allows, grouped by category, so you can fill one in and produce a document for that company.",
+          "points": [
+            "Templates are grouped by category, for example ANNUAL REQUIREMENTS (such as BOD Audited Financial Statement and Directors' Report, and BOD Lodgement and Submission of Annual Return) and ADDITIONAL SERVICES",
+            "Template names start with a short code: DR (director's resolution), MR (members' resolution) or BOD (board)",
+            "If you change the client's Business Plan, the list of templates changes too"
+          ],
+          "steps": [
+            "Open Clients and choose the client.",
+            "Click Templates in the Client Menu.",
+            "Pick a category and click the template you need.",
+            "Fill in the Manual Data Entry fields on the left, and tick the directors who will sign.",
+            "Click REFRESH PREVIEW to see the finished document.",
+            "Use Save, Download or Print, or click REQUEST SIGNATURE to ask the directors to sign."
+          ],
+          "note": "Documents sent for signing are listed under TEMPLATES WITH REQUESTED SIGNATURES. Each one shows its status, for example Pending, and can be renamed or removed."
+        }
+      },
+      {
+        "icon": "people",
+        "title": "Register of Members",
+        "description": "Keep each client's shareholders and shares. Share actions start from here.",
+        "detail": {
+          "summary": "The Register of Members is where a client's shareholders and their shares are kept. All the share actions start from this page.",
+          "points": [
+            "ADD PERSON, ADD ENTITY and ADD CLIENT add a member from the Library, a company, or another client",
+            "SHARES TRANSACTIONS shows the allotments and lets you create a new one",
+            "SHARES TYPE lists the share classes and lets you add a new one",
+            "DIVIDEND VOUCHERS and GENERATE REGISTER (choose Without Ceased or With Ceased) produce the documents",
+            "Each member shows ordinary shares, percentages and the total. A new column appears for every share type you add, for example Preference Shares",
+            "Open a member, then a share certificate, to transfer or reduce shares or to generate a certificate"
+          ],
+          "note": "Newer screens also have a SHARE CERTS button next to these actions."
+        }
+      }
+    ],
+    "workflow": [
+      {
+        "icon": "building",
+        "title": "Add the Client",
+        "description": "Add a client by hand or import it, then keep its details up to date."
+      },
+      {
+        "icon": "document",
+        "title": "Prepare Documents",
+        "description": "Update the registers, fill in templates and request director signatures."
+      },
+      {
+        "icon": "folder",
+        "title": "Save and Follow Up",
+        "description": "Keep files in the client's Storeroom and track tasks and reminders."
+      }
+    ],
+    "note": "ACE documents Cosec tools for clients, assistants, registers, templates, and the client storeroom.",
+    "guideUrl": "https://help.blazetech.my/docs/cosec-user/"
+  },
+  {
+    "slug": "assistant",
+    "name": "Assistant",
+    "eyebrow": "Assigned support work",
+    "phrase": "Support daily tasks efficiently.",
+    "description": "Support assigned clients, prepare documents, and complete assigned tasks according to the permissions available.",
+    "intro": "Focus on work that has been assigned to you, with a clear path from understanding the task to preparing the required material.",
+    "accent": "#008f8a",
+    "pale": "#e5f8f5",
+    "capabilities": [
+      {
+        "icon": "people",
+        "label": "Assigned clients"
+      },
+      {
+        "icon": "tasks",
+        "label": "Tasks"
+      },
+      {
+        "icon": "document",
+        "label": "Preparation"
+      }
+    ],
+    "responsibilities": [
+      {
+        "icon": "people",
+        "title": "Assigned Clients",
+        "description": "Access only the clients assigned to you by an authorised Cosec user.",
+        "detail": {
+          "summary": "An assistant account belongs to one Cosec, who creates it. You work on the clients that Cosec gives you. The Cosec assigns a client to you from the Assistant column in the Client Listing, so you see and work on those clients.",
+          "points": [
+            "You work under a single parent Cosec account",
+            "Once your account is activated you can do almost everything a Cosec can",
+            "You see a company's Register of Beneficial Owners (RBO) only if the parent Cosec has allowed it"
+          ],
+          "note": "An assistant cannot open the Register of Beneficial Owners unless the parent Cosec has allowed that access."
+        }
+      },
+      {
+        "icon": "clipboard",
+        "title": "Assigned Tasks",
+        "description": "Review the task details and scope made available to your account.",
+        "detail": {
+          "summary": "Tasks in ACE track actions that a Cosec, assistant or director must complete. Each task has a status and a deadline, so you can see what to do first.",
+          "points": [
+            "Each task is PENDING or COMPLETED and has a deadline",
+            "Mark a task as COMPLETED when it is done",
+            "Tasks can be created automatically by the system or by hand",
+            "Open your Task Listing to find your tasks, and check the Latest Remark column for notes from the Cosec"
+          ]
+        }
+      },
+      {
+        "icon": "document",
+        "title": "Document Preparation",
+        "description": "Prepare relevant documents using the access and instructions provided.",
+        "detail": {
+          "summary": "An assistant can do almost all the tasks a Cosec can, apart from the Register of Beneficial Owners unless access is granted. That includes working with templates for a client and getting documents ready for the Cosec.",
+          "points": [
+            "Do tasks the same way a Cosec does them in ACE",
+            "Register of Beneficial Owners details need access from the parent Cosec"
+          ],
+          "note": "An assistant follows the same steps as a Cosec."
+        }
+      },
+      {
+        "icon": "spark",
+        "title": "Support and Onboarding",
+        "description": "Help with documented new-client onboarding tasks where assigned.",
+        "detail": {
+          "summary": "An assistant can onboard a new client by completing a task and filling in the client form. When you finish, the client appears in the Client Listing. Take care with the year-end date, because it creates the next task automatically.",
+          "points": [
+            "Open the Onboard New Client task from your Task Listing",
+            "Fill in details such as Date Appointed, Account Status, SSM Registration No., Email, Contact No. and Incorporation Date",
+            "Enter the Current Financial Year End, up to three MSIC Codes, the Registered Address and the Business Address",
+            "Use the PREFILL WITH FIRMS ADDRESS and SAME AS REGISTERED ADDRESS buttons to save typing"
+          ],
+          "steps": [
+            "Go to your Task Listing page.",
+            "Click the Onboard New Client task.",
+            "Complete the form. Unless stated otherwise all fields are required (Foreign ID No. is optional).",
+            "Click the ADD button.",
+            "Find the new client on the Client Listing page."
+          ],
+          "note": "PREFILL WITH FIRMS ADDRESS works only if the firm has completed its address in its profile."
+        }
+      },
+      {
+        "icon": "users",
+        "title": "Assigned by the Cosec",
+        "description": "A Cosec gives you clients one by one from the Assistant column. You work on the clients assigned to you.",
+        "topic": "assistants"
+      },
+      {
+        "icon": "tasks",
+        "title": "Task Remarks",
+        "description": "Cosecs can leave remarks on a task addressed to an assistant. Check the Latest Remark column in the task list.",
+        "topic": "tasks"
+      }
+    ],
+    "workflow": [
+      {
+        "icon": "clipboard",
+        "title": "View Assigned Task",
+        "description": "Read the scope, client context, and instructions provided."
+      },
+      {
+        "icon": "document",
+        "title": "Prepare Document",
+        "description": "Complete the required material within your available access."
+      },
+      {
+        "icon": "review",
+        "title": "Submit for Review",
+        "description": "Pass the work onward when the assigned workflow provides a review step."
+      }
+    ],
+    "note": "ACE documents Assistant access around assigned clients and new-client onboarding tasks; access is controlled by assignment.",
+    "guideUrl": "https://help.blazetech.my/docs/assistant/"
+  },
+  {
+    "slug": "director",
+    "name": "Director",
+    "eyebrow": "Review and response",
+    "phrase": "Stay informed and review important matters.",
+    "description": "Review assigned items, access relevant board documents, check approval status, and respond to items where permitted.",
+    "intro": "Keep attention on the items shared with you, review the supporting detail, and respond only through actions available to your account.",
+    "accent": "#df7925",
+    "pale": "#fff1e4",
+    "capabilities": [
+      {
+        "icon": "inbox",
+        "label": "Assigned items"
+      },
+      {
+        "icon": "document",
+        "label": "Board documents"
+      },
+      {
+        "icon": "review",
+        "label": "Review"
+      },
+      {
+        "icon": "bell",
+        "label": "Updates"
+      }
+    ],
+    "responsibilities": [
+      {
+        "icon": "inbox",
+        "title": "Pending or Assigned Items",
+        "description": "Focus on items specifically shared with or assigned to your account.",
+        "detail": {
+          "summary": "In ACE, the things you need to act on are shown as tasks. Tasks work like a personal to-do list. Some are created automatically by the system and others by your company secretary (Cosec). Checking them regularly helps you see what is waiting for you and avoid missing deadlines.",
+          "points": [
+            "Tasks track actions that a firm, Cosec or director needs to complete",
+            "Each task has a status of PENDING or COMPLETED, and a deadline",
+            "A document sent for your signature arrives as a task called New Signature Request",
+            "Mark a task as completed once it is done"
+          ],
+          "note": "What you see depends on what your Cosec has sent to your account."
+        }
+      },
+      {
+        "icon": "document",
+        "title": "Board Documents",
+        "description": "Access relevant supporting documents when they are made available.",
+        "detail": {
+          "summary": "Documents reach a Director through the items your Cosec sends. When a Cosec asks you to sign a document, you open that document from your pending task and read it before you decide to approve or reject it.",
+          "points": [
+            "Log in to view details about your companies. One Director account can be linked to more than one company",
+            "Open the document from the task New Signature Request",
+            "Read the document and see which directors have been notified",
+            "Check your Inbox for related messages"
+          ],
+          "note": "Documents are reached through the items your Cosec sends to you."
+        }
+      },
+      {
+        "icon": "review",
+        "title": "Approval Status",
+        "description": "Check the status of a review or response where the workflow supports it.",
+        "detail": {
+          "summary": "When a Cosec sends a document for signing, ACE shows where it stands. Each director starts as Notified, and after a director approves and signs, that director is shown as approved or signed. This lets you and the Cosec see at a glance who still needs to act.",
+          "points": [
+            "A director who has been asked to sign shows the status Notified",
+            "Approve or reject the request, then choose a saved signature and click SIGN DOCUMENT",
+            "The signature appears on the document once it is signed",
+            "Tasks themselves are marked PENDING or COMPLETED"
+          ],
+          "note": "Statuses are shown only for documents that were sent to you for signing."
+        }
+      },
+      {
+        "icon": "bell",
+        "title": "Inbox or Notifications",
+        "description": "Follow relevant updates through the communication tools available to you.",
+        "detail": {
+          "summary": "The Inbox is ACE's internal messaging system. It lets you send messages to people within your circle. ACE also sends notifications and important announcements to all users, so it is a good idea to check your Inbox often.",
+          "points": [
+            "Find Inbox on the left side of the menu in the ACE portal",
+            "As a Director, message other Directors from the same company",
+            "Receive notifications and important announcements from ACE"
+          ],
+          "steps": [
+            "Log in to the ACE portal",
+            "Click Inbox in the left menu",
+            "Read the messages, notifications and announcements, or write to other Directors of your company"
+          ],
+          "note": "A Director can only message other Directors from the same company."
+        }
+      },
+      {
+        "icon": "inbox",
+        "title": "Pending Tasks",
+        "description": "Your dashboard shows pending tasks, your directorships and tasks nearing their deadline.",
+        "detail": {
+          "summary": "Pending Tasks is where you check what you still need to do in ACE. Your dashboard shows your pending tasks, your directorships and the tasks that are nearing their deadline, so you can deal with the most urgent ones first.",
+          "points": [
+            "See tasks with the status PENDING or COMPLETED, each with a deadline",
+            "See your directorships (the companies you are a director of)",
+            "See pending tasks that are close to their deadline",
+            "Mark a task as completed once you have done it"
+          ],
+          "steps": [
+            "Activate your account and complete your profile",
+            "Open your dashboard and check Pending Tasks",
+            "Open a task to read the details and act on it",
+            "Check your Inbox for messages"
+          ],
+          "note": "Tasks may be created automatically by the system or by your Cosec."
+        }
+      },
+      {
+        "icon": "person",
+        "title": "Your Signature",
+        "description": "Save a signature under Director Profile > Signature by drawing it online or uploading an image.",
+        "topic": "signatures"
+      },
+      {
+        "icon": "check",
+        "title": "Approve or Reject",
+        "description": "Open a signature request, click APPROVE or REJECT, choose a saved signature and click SIGN DOCUMENT.",
+        "topic": "esign"
+      }
+    ],
+    "workflow": [
+      {
+        "icon": "inbox",
+        "title": "Review Assigned Item",
+        "description": "Open the item that has been made available to your account."
+      },
+      {
+        "icon": "review",
+        "title": "Check Details",
+        "description": "Read the supporting information and relevant documents."
+      },
+      {
+        "icon": "check",
+        "title": "Review and Respond",
+        "description": "Respond using only the actions permitted for that item."
+      }
+    ],
+    "note": "Director access varies by assignment and permissions. This guide does not assume that every item can be approved.",
+    "guideUrl": "https://help.blazetech.my/docs/ace-documentation/quickstart/director-account/"
+  }
+]

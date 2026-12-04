@@ -1,0 +1,526 @@
+{
+  "base": "https://help.blazetech.my/docs/ace-documentation/",
+  "topics": [
+    {
+      "id": "what-is-ace",
+      "icon": "spark",
+      "color": "blue",
+      "title": "What is ACE?",
+      "tagline": "The big picture in one minute",
+      "summary": "ACE (Advanced Cosec Experience) is an online system made in Malaysia. It helps companies that provide company-secretarial services to look after Malaysian companies.",
+      "points": [
+        "Built as a cloud service (SaaS), so there is nothing to install",
+        "Follows the normal day-to-day workflow of a Cosec",
+        "Made for businesses operating in Malaysia"
+      ],
+      "link": "general/",
+      "shot": "/img/general/real-dashboard.png"
+    },
+    {
+      "id": "user-types",
+      "icon": "people",
+      "color": "violet",
+      "title": "User Types",
+      "tagline": "Who can use ACE?",
+      "summary": "There are four kinds of users. What you can see and do depends on which one you are.",
+      "cards": [
+        {
+          "label": "Firm",
+          "text": "Manages its own group of Cosecs. How many Cosecs it can add depends on its subscription."
+        },
+        {
+          "label": "Cosec",
+          "text": "The main user who manages companies. Belongs to one Firm only."
+        },
+        {
+          "label": "Assistant",
+          "text": "Helps the Cosec. Almost the same abilities, with a few features hidden."
+        },
+        {
+          "label": "Director",
+          "text": "Logs in to view details of their own companies. Can have more than one company."
+        }
+      ],
+      "link": "user-accounts/user-types/"
+    },
+    {
+      "id": "creating-account",
+      "icon": "users",
+      "color": "green",
+      "title": "Creating an Account",
+      "tagline": "Who creates whom?",
+      "summary": "Accounts are always created by the user one level above. You must log in as that user to create the next one.",
+      "chain": [
+        {
+          "label": "Firm",
+          "text": "creates the Cosec"
+        },
+        {
+          "label": "Cosec",
+          "text": "creates the Assistant"
+        },
+        {
+          "label": "Cosec / Assistant",
+          "text": "creates the Director"
+        }
+      ],
+      "link": "user-accounts/creating-an-account/"
+    },
+    {
+      "id": "activate-account",
+      "icon": "check",
+      "color": "orange",
+      "title": "Activating an Account",
+      "tagline": "A step by step guide for ACE",
+      "summary": "Every ACE user starts by activating their account, then follows the steps for their role. Here is the order for each role.",
+      "guide": true,
+      "tip": "To activate: open the registration email, click **CLICK HERE TO RESET YOUR PASSWORD** and set your own password (at least 8 characters, with 1 UPPERCASE letter, 1 lowercase letter, 1 number and 1 symbol). If the link expires, click **Forgot password** on the login page.",
+      "link": "user-accounts/activating-an-account/",
+      "shot": "/img/general/real-login.png"
+    },
+    {
+      "id": "edit-profile",
+      "icon": "person",
+      "color": "blue",
+      "title": "Edit Your Profile",
+      "tagline": "Keep your details complete",
+      "summary": "Every user should fill in their profile, because the information is used in other parts of ACE.",
+      "steps": [
+        "Log in and hover over your name at the top-right corner.",
+        "Click the first link in the menu (Firm Profile, Cosec Profile and so on).",
+        "Scroll to the bottom and click EDIT.",
+        "Fill in as much as you can. The email cannot be changed.",
+        "Click UPDATE DETAILS to save."
+      ],
+      "link": "edit-your-profile/",
+      "tip": "In the newer version the profile page has tabs for Details, Referral Code, Signature and CTC Signature. When editing a Cosec profile you can also pick a Title Conferred such as DATO' or DATUK.",
+      "shot": "/img/general/real-edit-profile.png"
+    },
+    {
+      "id": "mfa",
+      "icon": "shield",
+      "color": "violet",
+      "title": "Security: MFA and 2FA",
+      "tagline": "An extra lock on your account",
+      "summary": "Two-factor authentication (2FA) adds a second check after your password, so a stolen or guessed password alone is not enough to get in.",
+      "cards": [
+        {
+          "label": "Email code",
+          "text": "ACE emails you a 6-digit code each time you log in."
+        },
+        {
+          "label": "Authenticator app",
+          "text": "An app on your phone (such as Google Authenticator) shows the code. Works without internet once set up."
+        }
+      ],
+      "steps": [
+        "Click your name (top-right), then SECURITY.",
+        "Click Enable Two-Factor Authentication.",
+        "Choose Email Verification or Authenticator App.",
+        "Enter the 6-digit code (scan the QR code first if you chose the app).",
+        "Click Confirm & Enable. You can switch method later from the same page."
+      ],
+      "link": "security-2/security/",
+      "shot": "/img/general/real-mfa.png"
+    },
+    {
+      "id": "session-timeout",
+      "icon": "calendar",
+      "color": "orange",
+      "title": "Session Timeout",
+      "tagline": "Auto sign-out when you step away",
+      "summary": "If you are inactive for a while, ACE signs you out to protect your account. The default is 10 minutes and you can pick anything from 10 to 30 minutes.",
+      "points": [
+        "Go to SECURITY under your profile menu, choose a time and click UPDATE",
+        "About 30 seconds before sign-out a countdown appears: choose “Stay Signed In” or “Log Out”",
+        "With many tabs open, activity in one tab keeps all of them signed in, and a logout in one signs out all"
+      ],
+      "link": "security-2/session-timeout/",
+      "shot": "/img/general/real-session-timeout.png"
+    },
+    {
+      "id": "member-login",
+      "icon": "document",
+      "color": "green",
+      "title": "Member Login (add-on)",
+      "tagline": "Let shareholders view their shares online",
+      "summary": "A Firm can buy extra “login slots” so that members or shareholders of a client company can log in and see their shares. This is a paid add-on, separate from the main package.",
+      "chain": [
+        {
+          "label": "Firm",
+          "text": "Clients list > pick client > Members Login > enter number of slots > UPDATE"
+        },
+        {
+          "label": "Cosec",
+          "text": "Client > Register of Members > click ENABLE next to the member and confirm"
+        },
+        {
+          "label": "Member",
+          "text": "Receives an email, creates a password and can then view the shares"
+        }
+      ],
+      "note": "Slots can only be given up to the number shown on the page. A member who is also a Director shows “DIRECTOR*” and is managed from the Directors list. Click DISABLE any time to remove access.",
+      "link": "member-login/"
+    },
+    {
+      "id": "packages",
+      "icon": "subscription",
+      "color": "blue",
+      "title": "Subscription Packages",
+      "tagline": "Pick the plan that fits your firm",
+      "summary": "Each Firm subscribes to a package, which decides how many Cosecs, clients, assistants and directors it can have.",
+      "table": {
+        "head": [
+          "Package",
+          "Cosecs",
+          "Max clients",
+          "Max assistants",
+          "Max directors"
+        ],
+        "rows": [
+          [
+            "ACE Lite",
+            "1",
+            "100",
+            "2",
+            "5"
+          ],
+          [
+            "ACE Med",
+            "1",
+            "500",
+            "20",
+            "10"
+          ],
+          [
+            "ACE Pro",
+            "3",
+            "1000",
+            "Unlimited",
+            "15"
+          ]
+        ]
+      },
+      "note": "To subscribe, fill in the contact form on the help site. They reply within 48 hours.",
+      "link": "subscription-packages/"
+    },
+    {
+      "id": "templates",
+      "icon": "clipboard",
+      "color": "violet",
+      "title": "Templates",
+      "tagline": "Write once, use for every client",
+      "summary": "A template is a ready-made document with blanks written as tags, such as [[COMPANY NAME]] or [[DATE]]. When you open it under a client, ACE fills the blanks with that client's real details. You can then download it as a PDF.",
+      "cards": [
+        {
+          "label": "System",
+          "text": "Made by ACE. Everyone can use them."
+        },
+        {
+          "label": "Master",
+          "text": "Made and managed by the Firm. All its Cosecs can use them."
+        },
+        {
+          "label": "Common",
+          "text": "Made and managed by the Cosec."
+        }
+      ],
+      "note": "You can only edit templates you created. To change someone else's, duplicate it first. The copy goes to your own level and you can edit it.",
+      "link": "templates/",
+      "steps": [
+        "Open Templates, find a template and click DUPLICATE. The copy is yours to edit.",
+        "Click EDIT on the copy. Change the title and type or paste your own wording into the editor.",
+        "Use INSERT PLACEHOLDER to add tags such as [[COMPANY NAME]] or [[DIRECTOR 1]].",
+        "Click UPDATE TEMPLATE.",
+        "Open the template under a client. Tick the directors who will sign, then click REFRESH PREVIEW.",
+        "Use SAVE, DOWNLOAD or PRINT. Downloading is only allowed when every value has been filled in."
+      ],
+      "shot": "/img/general/real-templates.png"
+    },
+    {
+      "id": "tasks",
+      "icon": "tasks",
+      "color": "green",
+      "title": "Tasks",
+      "tagline": "Your to-do list inside ACE",
+      "summary": "Tasks help a Firm, Cosec or Director keep track of things that must be done. Some are created by the system and some you add yourself.",
+      "points": [
+        "Each task is PENDING or COMPLETED",
+        "Each task has a deadline",
+        "Mark it COMPLETED when it is done"
+      ],
+      "link": "tasks/",
+      "steps": [
+        "Go to Tasks and click CREATE TASK.",
+        "Pick the client, then type a subject, description and deadline.",
+        "Add reminders: choose the date and time, and tick Internal Messaging or Email. Use ADD ANOTHER REMINDER for more.",
+        "Optional: upload a file, or tick \"Attach Template To This Task\".",
+        "Open a task later to EDIT DEADLINE, add a remark, or click MARK AS COMPLETE. A new remark shows in the list under Latest Remark."
+      ],
+      "note": "A task can carry a template. Open the task and click GENERATE to see the document preview, then download or print it.",
+      "shot": "/img/general/real-tasks.png"
+    },
+    {
+      "id": "ctc",
+      "icon": "review",
+      "color": "orange",
+      "title": "Certified True Copy (CTC)",
+      "tagline": "Stamp and sign a PDF inside ACE",
+      "summary": "Add a Certified True Copy stamp and your saved signature to a PDF without touching the original file.",
+      "steps": [
+        "Log in as Cosec, open the client, then go to Storeroom.",
+        "Click the CTC icon on the right of the PDF.",
+        "Choose where the stamp goes: First Page Only, Fixed Position on All Pages, or Individual Page Position. Drag the handles to resize or rotate it.",
+        "Pick your saved signature, click Apply CTC Position & Save PDF, then Proceed.",
+        "A new stamped PDF is saved in the same folder as the original."
+      ],
+      "link": "certified-true-copy-ctc/"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "business-plans",
+      "icon": "layers",
+      "title": "Business Plans",
+      "tagline": "The Firm decides which templates clients get",
+      "summary": "A Business Plan is a package set up by the Firm. It has a name, a price and remarks, and it groups templates into categories. The plan a client is on decides which templates the Cosec can use for that client.",
+      "steps": [
+        "Log in as Firm and open Business Plan.",
+        "Click CREATE BUSINESS PLAN. Fill in the status, name, price and remarks (newer versions require a price).",
+        "Open the new plan and click ADD NEW CATEGORY.",
+        "Inside the category click ATTACH TEMPLATE, tick the templates and click SUBMIT.",
+        "To move a client to another plan, the Cosec opens Clients > the client > Client Information > EDIT, changes Business Plan and clicks UPDATE."
+      ],
+      "note": "Deleting a category also removes the templates inside it from that plan. ACE asks you to confirm first.",
+      "link": "https://help.blazetech.my/docs/firm-user/"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "esign",
+      "icon": "send",
+      "title": "Director e-Signature",
+      "tagline": "Ask directors to sign online",
+      "summary": "A Cosec can send a template to the directors of a client for signing. The directors are notified, sign online, and their saved signatures appear on the document.",
+      "steps": [
+        "Cosec: open **Clients > the client > Templates**, then open a template such as **DR Appointment of Director**.",
+        "Fill in the **Manual Data Entry** fields and tick the directors (at least one). Click REFRESH PREVIEW.",
+        "Click REQUEST SIGNATURE. Each director shows the status NOTIFIED and gets a task called **New Signature Request**.",
+        "Director: log in, open the pending task and the document, click APPROVE (or REJECT), choose a saved signature and click SIGN DOCUMENT.",
+        "Cosec: the director now shows as **approved or signed**. Use SAVE AS PDF, DOWNLOAD or PRINT.",
+        "After a director has signed, the Cosec can use REFRESH PREVIEW, CHANGE STATUS or REMOVE TEMPLATE to update or withdraw the request."
+      ],
+      "tip": "A director can save a signature first under **Director Profile > Signature**, by drawing it online or uploading an image.",
+      "link": "https://help.blazetech.my/docs/cosec-user/"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "signatures",
+      "icon": "person",
+      "title": "Signature and CTC Stamp",
+      "tagline": "Save your signature once, use it everywhere",
+      "summary": "Your signature is kept in your profile and is reused on documents, certificates and certified true copies.",
+      "steps": [
+        "Click your name at the top right, then COSEC PROFILE, then Signature.",
+        "Click CREATE SIGNATURE ONLINE and draw with the mouse, then Save Signature. Or click UPLOAD SIGNATURE IMAGE.",
+        "To remove it, click REMOVE THIS SIGNATURE.",
+        "For Certified True Copy, click USE AS CTC, choose the CTC Date and check the preview stamp, then SAVE. You can keep several dated CTC signatures."
+      ],
+      "note": "The preview stamp shows CERTIFIED TRUE COPY, your signature, your name, licence number and the date.",
+      "link": "https://help.blazetech.my/docs/cosec-user/signature/"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "add-clients",
+      "icon": "building",
+      "title": "Adding Clients",
+      "tagline": "Type one in, or import many",
+      "summary": "A Cosec can add a company by hand or import it. The Client Listing has the buttons for each way.",
+      "cards": [
+        {
+          "label": "ADD CLIENT",
+          "text": "Fill in the form. Company name, date appointed, SSM and old SSM number, incorporation date and financial year end are required."
+        },
+        {
+          "label": "IMPORT MBRS",
+          "text": "Upload the MBRS file for an existing company."
+        },
+        {
+          "label": "IMPORT SECTION 14",
+          "text": "For a newly started company (newer version)."
+        },
+        {
+          "label": "IMPORT EXCEL",
+          "text": "Upload a sheet with client name, registration numbers, incorporation date and financial year end."
+        },
+        {
+          "label": "CLIENT TRANSFER REQUESTS",
+          "text": "Shows clients that another firm has transferred to you. Open it to accept them (a number badge shows how many are waiting)."
+        },
+        {
+          "label": "IMPORT VIA PDF",
+          "text": "On older screens, a client can also be imported from a PDF file."
+        }
+      ],
+      "note": "After import, use the Assistant column (ADD or VIEW) to give each client its assistant. A banner on the dashboard reminds you when your Cosec profile is not complete.",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "shot": "/img/general/real-add-clients.png"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "shares",
+      "icon": "folder",
+      "title": "Share Allotments and Types",
+      "tagline": "Draft first, then lock it in",
+      "summary": "Shares are managed in a client's Register of Members. An allotment is saved as a draft first, and once processed it can no longer be changed.",
+      "steps": [
+        "Open Clients > the client > Register of Members > SHARES TRANSACTIONS > CREATE ALLOTMENT PROCESS.",
+        "Choose the Type of Share and the Transaction Date.",
+        "Click SELECT RECIPIENTS (hold Ctrl to choose many). Enter Number of Shares and Consideration (RM) for each.",
+        "Click SAVE AS DRAFT. You can still upload files or click DELETE ALLOTMENT.",
+        "Click PROCESS ALLOTMENT and confirm. The register is updated."
+      ],
+      "tip": "To add a new kind of share, go to SHARES TYPE > NEW SHARE TYPE and fill in the share class, voting rights, dividend mode (Flexi or Fixed), Preference or Others, dividend rate and series. It then appears as its own column in the register.",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "shot": "/img/general/real-sharetypes.png"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "share-transfer",
+      "icon": "document",
+      "title": "Share Transfer, Reduction and Certificates",
+      "tagline": "Move, reduce and certify shares",
+      "summary": "Open a member in the Register of Members, then open one of their share certificates to see the actions.",
+      "steps": [
+        "To transfer, click TRANSFER, then SELECT RECIPIENTS. Enter the shares each recipient receives and the consideration. The balance updates by itself.",
+        "Pick the transaction date and click SAVE DRAFT or PROCESS TRANSFER. The old certificate becomes CANCELLED and new certificates are issued.",
+        "To reduce shares, click REDUCTION, fill in the reduction amount and consideration and click SAVE AS DRAFT.",
+        "To print a certificate, click GENERATE CERTIFICATE, then SELECT SIGNATORIES. Include your signature and choose at most 2 directors."
+      ],
+      "note": "Without a Cosec signature or active directors, ACE shows red warnings and the certificate carries a watermark.",
+      "link": "https://help.blazetech.my/docs/cosec-user/"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "mbrs-file",
+      "icon": "folder",
+      "title": "MBRS Annual Return File",
+      "tagline": "Create the file for filing",
+      "summary": "ACE can prepare the MBRS filing file for a client and give it to you as a ZIP download.",
+      "steps": [
+        "Open Clients > the client > MBRS.",
+        "Choose ANNUAL RETURN FILING or FINANCIAL STATEMENT FILING and confirm \"Proceed\".",
+        "Fill in the form: type of submission, year and the disclosure answers.",
+        "Click PREVIEW to check, then GENERATE. A ZIP file is downloaded."
+      ],
+      "note": "ACE shows a message that this function is still being improved, so check the result before filing.",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "shot": "/img/general/real-mbrs.png"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "assistants",
+      "icon": "users",
+      "title": "Assistants",
+      "tagline": "Add helpers and give them clients",
+      "summary": "A Cosec creates assistants and then chooses which clients each one can work on.",
+      "steps": [
+        "Click your name at the top right and choose ASSISTANT, then ADD ASSISTANT.",
+        "Fill in the name, email, status and remarks, then save.",
+        "To give a client an assistant, open the Client Listing and click ADD or VIEW in the Assistant column.",
+        "Tick the assistant. There is also an ALLOW RBO tick box for each one. Click SAVE."
+      ],
+      "note": "On a task, a Cosec can leave a remark addressed to an assistant.",
+      "link": "https://help.blazetech.my/docs/cosec-user/assistants/",
+      "shot": "/img/general/real-assistants.png"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "id": "storeroom",
+      "icon": "folder",
+      "title": "Storeroom",
+      "tagline": "Keep each client's files together",
+      "summary": "Every client has a Storeroom for documents, with folders and a document date for each file.",
+      "steps": [
+        "Open Clients > the client > Storeroom.",
+        "Click Browse (Ctrl+click for many files), set the Document Date and click UPLOAD FILES.",
+        "To keep a generated template, click SAVE AS PDF on the template page, type a name, pick the folder and click SAVE.",
+        "Each file has icons to share, edit, delete or see its details."
+      ],
+      "note": "A folder that still holds documents cannot be deleted. ACE shows an error until the files are moved or removed.",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "shot": "/img/general/real-storeroom.png"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "id": "client-templates",
+      "icon": "clipboard",
+      "title": "Templates for a Client",
+      "tagline": "Pick, fill in and sign",
+      "summary": "Each client has its own Templates page. It lists the templates that the client's Business Plan allows, grouped by category, so you can fill one in and produce a document for that company.",
+      "points": [
+        "Templates are grouped by category, for example ANNUAL REQUIREMENTS (such as BOD Audited Financial Statement and Directors' Report, and BOD Lodgement and Submission of Annual Return) and ADDITIONAL SERVICES",
+        "Template names start with a short code: DR (director's resolution), MR (members' resolution) or BOD (board)",
+        "If you change the client's Business Plan, the list of templates changes too"
+      ],
+      "steps": [
+        "Open Clients and choose the client.",
+        "Click Templates in the Client Menu.",
+        "Pick a category and click the template you need.",
+        "Fill in the Manual Data Entry fields on the left, and tick the directors who will sign.",
+        "Click REFRESH PREVIEW to see the finished document.",
+        "Use Save, Download or Print, or click REQUEST SIGNATURE to ask the directors to sign."
+      ],
+      "note": "Documents sent for signing are listed under TEMPLATES WITH REQUESTED SIGNATURES. Each one shows its status, for example Pending, and can be renamed or removed.",
+      "shot": "/img/general/real-templates.png"
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "id": "register-members",
+      "icon": "people",
+      "title": "Register of Members",
+      "tagline": "Where the shares start",
+      "summary": "The Register of Members is where a client's shareholders and their shares are kept. All the share actions start from this page.",
+      "points": [
+        "ADD PERSON, ADD ENTITY and ADD CLIENT add a member from the Library, a company, or another client",
+        "SHARES TRANSACTIONS shows the allotments and lets you create a new one",
+        "SHARES TYPE lists the share classes and lets you add a new one",
+        "DIVIDEND VOUCHERS and GENERATE REGISTER (choose Without Ceased or With Ceased) produce the documents",
+        "Each member shows ordinary shares, percentages and the total. A new column appears for every share type you add, for example Preference Shares",
+        "Open a member, then a share certificate, to transfer or reduce shares or to generate a certificate"
+      ],
+      "note": "Newer screens also have a SHARE CERTS button next to these actions."
+    },
+    {
+      "color": "blue",
+      "badge": "New from demo videos",
+      "link": "https://help.blazetech.my/docs/cosec-user/",
+      "id": "whats-new",
+      "icon": "spark",
+      "title": "What's New in ACE",
+      "tagline": "Changes in the latest screens",
+      "summary": "Newer ACE screens (version 2.5.0 is shown in the footer) look different from the older demo recordings. These are the changes seen, and the steps work the same way.",
+      "points": [
+        "Client Listing: a Filter FYE by Month filter, an e-invoice column and a progress badge at the top right",
+        "New import buttons: IMPORT MBRS, IMPORT SECTION 14 and IMPORT EXCEL, plus ASSIGN ASSISTANT and ASSIGN NEW CLIENTS",
+        "Left menu: MYDATA SSM, IRIS and E-INVOICE (and EZOPT for a Firm)",
+        "Business Plans now have a price, and it is required. The Firm user menu also has Payment History and FIUU Account",
+        "Share certificates: choose the signatories, which are your own signature and at most 2 directors",
+        "Register of Members: an extra column for each share type",
+        "Templates: the new Word-style editor, in use since 23 May 2026"
+      ],
+      "note": "Older screens (version 1.0.17) are simpler, with fewer buttons."
+    }
+  ]
+}
