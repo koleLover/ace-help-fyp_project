@@ -46,10 +46,10 @@
 
             <div class="gi3-grid ft-grid">
                 @foreach ([
+                    ['ekyc', 'e-KYC', 'Know your customer procedures.', route('modules', 'e-kyc'), 'gi3--5'],
+                    ['esign', 'Director e-Signature', 'Directors may sign online.', route('general') . '#esign', 'gi3--1'],
+                    ['shares', 'Shares and Certificates', 'Allot, transfer and issue share certs instantly.', route('general') . '#shares', 'gi3--2'],
                     ['templates', 'Templates', 'Write once, use for every client.', route('general') . '#templates', 'gi3--0'],
-                    ['esign', 'Director e-Signature', 'Ask directors to sign online.', route('general') . '#esign', 'gi3--1'],
-                    ['shares', 'Shares and Certificates', 'Allot, transfer and certify shares.', route('general') . '#shares', 'gi3--2'],
-                    ['ekyc', 'e-KYC', 'Check identities without paper.', route('modules', 'e-kyc'), 'gi3--5'],
                     ['ezopt', 'EzOpt', 'Buy, sell and transfer clients.', route('modules', 'ezopt'), 'gi3--4'],
                     ['einvoice', 'e-Invoice', 'Subscribe and issue e-Invoices.', route('modules', 'e-invoice'), 'gi3--3'],
                 ] as $f)
@@ -100,11 +100,12 @@
             </div>
             <div class="pp__grid">
                 @foreach ([
+                    ['Activating an account: it starts with the Firm', 'Guide', 'check', route('general') . '#activate-account'],
                     ['Security: MFA and 2FA', 'Guide', 'shield', route('general') . '#mfa'],
                     ['Subscription packages', 'Guide', 'subscription', route('general') . '#packages'],
                     ['Templates', 'Guide', 'clipboard', route('general') . '#templates'],
                     ['Certified True Copy', 'Guide', 'review', route('general') . '#ctc'],
-                    ['e-KYC and AML/PEP screening', 'Video', 'person', route('videos') . '#cosec'],
+                    ['e-KYC', 'Video', 'person', route('videos') . '#cosec'],
                 ] as $p)
                     <a class="pp__card" href="{{ $p[3] }}">
                         <span class="pp__icon"><x-icon :name="$p[2]" :size="22" /></span>

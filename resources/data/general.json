@@ -72,7 +72,7 @@
       "color": "orange",
       "title": "Activating an Account",
       "tagline": "A step by step guide for ACE",
-      "summary": "Every ACE user starts by activating their account, then follows the steps for their role. Here is the order for each role.",
+      "summary": "Activation starts with the Firm: the firm owner verifies the account first and sets up the Cosec logins. Each Cosec then activates, and after that the Cosec's assistants. Follow the steps for your role.",
       "guide": true,
       "tip": "To activate: open the registration email, click **CLICK HERE TO RESET YOUR PASSWORD** and set your own password (at least 8 characters, with 1 UPPERCASE letter, 1 lowercase letter, 1 number and 1 symbol). If the link expires, click **Forgot password** on the login page.",
       "link": "user-accounts/activating-an-account/",
