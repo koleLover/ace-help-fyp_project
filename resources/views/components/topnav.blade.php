@@ -8,7 +8,6 @@
     <a class="nav-link {{ $active === 'home' ? 'nav-link--active' : '' }}" href="{{ route('home') }}">Home</a>
     <a class="nav-link {{ $active === 'general' ? 'nav-link--active' : '' }}" href="{{ route('general') }}">General Info</a>
     <a class="nav-link {{ $active === 'roles' ? 'nav-link--active' : '' }}" href="{{ route('roles') }}">Explore roles</a>
-    <a class="nav-link {{ $active === 'videos' ? 'nav-link--active' : '' }}" href="{{ route('videos') }}">Videos</a>
     @if ($modules)
         <div class="nav-drop" data-nav-drop>
             <button type="button" class="nav-link nav-drop__btn {{ $active === 'modules' ? 'nav-link--active' : '' }}" aria-haspopup="true" aria-expanded="false">
@@ -28,4 +27,5 @@
             </div>
         </div>
     @endif
+    <a class="nav-link {{ $active === 'videos' ? 'nav-link--active' : '' }}" href="{{ route('videos') }}">Videos</a>
 </nav>

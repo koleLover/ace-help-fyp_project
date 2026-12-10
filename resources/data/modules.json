@@ -6,17 +6,17 @@
       "name": "Template Editor",
       "icon": "clipboard",
       "help": "template-editor/",
-      "intro": "The new Word-style editor for your templates, and how to use tags in it.",
+      "intro": "A Word-style editor for your templates, and how to use tags in it.",
       "topics": [
         {
           "color": "blue",
           "id": "template-editor-overview",
           "icon": "document",
-          "title": "The New Template Editor",
-          "tagline": "Know how the new editor behaves",
-          "summary": "ACE has a new Word-style template editor, in use since 23 May 2026. It replaces the one used since launch and gives more freedom with formatting.",
+          "title": "The Template Editor",
+          "tagline": "Write and edit templates like in Word",
+          "summary": "ACE has a Word-style template editor that gives you more freedom with formatting.",
           "points": [
-            "Clicking any Edit button opens the editor in a new tab. You can close the old tab afterwards.",
+            "Clicking any Edit button opens the editor in a new tab. You can close the previous tab afterwards.",
             "Not every Word feature works in every case, so simple formatting gives the best results.",
             "The editor saves in the background, but a network problem can stop this."
           ],
@@ -28,16 +28,16 @@
           "color": "blue",
           "id": "using-tags-in-template",
           "icon": "clipboard",
-          "title": "Using Tags in a Template",
-          "tagline": "Insert data tags into your templates",
-          "summary": "Tags are the blanks that ACE fills in for each client. You pick them from the list on the left side of the editor.",
+          "title": "Template Tags",
+          "tagline": "Fill in client details automatically",
+          "summary": "Tags are blanks that ACE fills in for each client. Pick them from the list on the left of the editor.",
           "steps": [
-            "Open the editor. The template tags are listed on the left side of the screen.",
-            "Place your cursor in the template where the tag should go.",
-            "Click the triangle beside a group of similar tags to open the group.",
-            "Click the tag you want. It is pasted at your cursor."
+            "Open the editor and find the tags on the left.",
+            "Place your cursor where the tag should go.",
+            "Open a group of tags with the triangle beside it.",
+            "Click the tag you want."
           ],
-          "note": "The editor pastes a tag as {[string]}. It becomes the standard [[string]] format after the template is saved and opened again.",
+          "note": "A tag shows as {[string]} first. After you save and reopen the template, it becomes [[string]].",
           "link": "https://help.blazetech.my/docs/template-editor/template-editor/",
           "shot": "/img/modules/templates.png"
         }
@@ -57,7 +57,7 @@
           "id": "gamification-overview",
           "icon": "spark",
           "title": "Gamification Overview",
-          "tagline": "Earn renewal discounts with missions",
+          "tagline": "Finish simple goals, get renewal discounts",
           "summary": "ACE rewards you for using it. Finish missions and you can redeem discounts on your next subscription renewal.",
           "points": [
             "Missions are the way to earn rewards",
@@ -72,7 +72,7 @@
           "id": "missions",
           "icon": "tasks",
           "title": "Missions",
-          "tagline": "See which missions you can complete",
+          "tagline": "See the 15 goals you can complete",
           "summary": "There are 15 missions, each needing a minimum number of actions in ACE. They cover things like setting up assistants, migrating clients, generating documents and subscribing to add-ons.",
           "points": [
             "Examples: migrate 10 clients, create 5 own templates, enable 10 director logins",
@@ -99,39 +99,24 @@
           "color": "blue",
           "id": "about-e-kyc",
           "icon": "shield",
-          "title": "e-KYC in ACE",
-          "tagline": "Understand how ACE verifies identities",
+          "title": "e-KYC",
+          "tagline": "Check who a person is, without paper",
           "summary": "e-KYC lets you check the identity of people under your account without handling paper documents. ACE scans the identity details, and the person can do it right away from a phone or computer.",
           "points": [
             "Checks the profiles under your account",
             "No physical documents needed",
             "Can be done instantly on a smartphone or computer",
-            "Related guides cover pricing, purchasing and sample reports"
+            "Related guides cover purchasing and sample reports"
           ],
           "link": "https://help.blazetech.my/docs/e-kyc/about-e-kyc/",
           "shot": "/img/ekyc/page-purchases.png"
         },
         {
           "color": "blue",
-          "id": "e-kyc-pricing",
-          "icon": "subscription",
-          "title": "e-KYC Pricing",
-          "tagline": "See what each check costs",
-          "summary": "There are two paid services, each charged at a fixed price.",
-          "points": [
-            "MyKad/Passport Verification: RM 5.00 per check",
-            "AML/PEP Report: RM 50.00 per report"
-          ],
-          "note": "The price shown does not say whether taxes or fees are included.",
-          "link": "https://help.blazetech.my/docs/e-kyc/about-e-kyc/pricing/",
-          "shot": "/img/topics/e-kyc-e-kyc-pricing.png"
-        },
-        {
-          "color": "blue",
           "id": "purchasing-e-kyc",
           "icon": "clipboard",
           "title": "Purchasing e-KYC",
-          "tagline": "Buy and collect e-KYC or AML/PEP checks",
+          "tagline": "Buy an identity check or AML/PEP report",
           "summary": "A Cosec or Assistant can buy an e-KYC check, an AML/PEP report, or both for a person in the Library. After payment, the person verifies through an emailed link, or the report is generated for you to download.",
           "steps": [
             "Log in as a Cosec or Assistant user.",
@@ -161,14 +146,14 @@
           "id": "e-kyc-sample-reports",
           "icon": "document",
           "title": "Sample Reports",
-          "tagline": "Preview the reports you will receive",
+          "tagline": "See what the reports look like",
           "summary": "Example PDFs show what you get after buying e-KYC in ACE: a MyKad verification report and an AML/PEP report.",
           "points": [
             "MyKad Verification sample report (PDF)",
             "AML/PEP sample report (PDF)"
           ],
           "link": "https://help.blazetech.my/docs/e-kyc/about-e-kyc/sample-reports/",
-          "shot": "/img/topics/e-kyc-e-kyc-sample-reports.png"
+          "shot": "/img/ekyc/sample-reports.png"
         }
       ],
       "blurb": "Manage identity verification with ease.",
@@ -186,7 +171,7 @@
           "id": "about-mydata-ssm",
           "icon": "building",
           "title": "About MyData SSM",
-          "tagline": "What the MyData SSM module offers",
+          "tagline": "Search and buy SSM company information",
           "summary": "ACE has teamed up with MYDATA SSM so you can search for and buy information about companies registered with SSM, all inside ACE. Anyone with active login access can use it.",
           "points": [
             "Search, extract and buy SSM company information within ACE",
@@ -229,13 +214,12 @@
           "id": "ezopt-overview",
           "icon": "spark",
           "title": "EzOpt Overview",
-          "tagline": "Moving clients between firms",
-          "summary": "EzOpt is an ACE feature for moving clients from one firm to another. It supports both the firm giving up a client and the firm taking over.",
+          "tagline": "Buy, sell and move clients between firms",
+          "summary": "EzOpt moves a client from one firm to another. One firm gives up the client and the other takes over.",
           "points": [
-            "List your own clients and browse clients other firms have listed",
-            "Buy one client or several from the marketplace",
-            "Follow a transfer from start to finish",
-            "Manage transfer documents and record the handover status"
+            "List your own clients for sale",
+            "Browse and buy clients from other firms",
+            "Follow the transfer from start to finish"
           ],
           "link": "https://help.blazetech.my/docs/ezopt/ezopt-overview/",
           "shot": "/img/ezopt/ezopt-overview.png"
@@ -244,63 +228,47 @@
           "color": "blue",
           "id": "browsing-marketplace",
           "icon": "inbox",
-          "title": "Browsing the Marketplace",
-          "tagline": "Find clients other firms are selling",
-          "summary": "The marketplace shows every client put up for sale, grouped by city and postcode. A buyer must sign an NDA with the selling firm before seeing client details.",
+          "title": "Browse Listings",
+          "tagline": "See which clients are for sale",
+          "summary": "The marketplace lists clients for sale by city and postcode. Sign an NDA with the selling firm to see client details.",
           "steps": [
             "Click the EZOPT tab in the navigation bar.",
-            "Look through the listings, which are grouped by City and Postcode.",
-            "Click a row to see all clients under that city and postcode.",
-            "Click VIEW next to a client to open its details.",
-            "Once the NDA is signed, you can see the listing and client information."
+            "Click a city and postcode row to see its clients.",
+            "Click VIEW next to a client.",
+            "Sign the NDA to see the listing and client details."
           ],
-          "note": "The NDA only needs to be signed once, not for every future transaction.",
+          "note": "The NDA only needs to be signed once.",
           "link": "https://help.blazetech.my/docs/ezopt/browsing-the-ezopt-marketplace/",
           "shot": "/img/ezopt/ezopt-browse.png"
         },
         {
           "color": "blue",
-          "id": "list-single-client",
-          "icon": "person",
-          "title": "List One Client for Sale",
-          "tagline": "Put one client on the marketplace",
-          "summary": "A firm can list one of its clients for sale from the client's info page.",
+          "id": "list-clients",
+          "icon": "users",
+          "title": "Sell Clients",
+          "tagline": "Put your clients up for sale",
+          "summary": "List one client from its info page, or tick several clients and list them together.",
           "steps": [
             "Go to the Clients index.",
-            "Click the client you want to sell to open its info page.",
-            "Click the LIST FOR SALE button.",
-            "Fill in the Offer Price, Start Date and End Date.",
-            "After it succeeds, view your listing on the EzOpt marketplace."
+            "Open one client, or tick the clients you want to sell.",
+            "Click LIST FOR SALE.",
+            "Fill in the Offer Price, Start Date and End Date."
           ],
+          "note": "Clients listed together share the same price per client and the same dates.",
           "link": "https://help.blazetech.my/docs/ezopt/lesson-1/listing-a-single-client-for-sale/"
         },
         {
           "color": "blue",
-          "id": "list-multiple-clients",
-          "icon": "users",
-          "title": "List Many Clients for Sale",
-          "tagline": "Put several clients on sale together",
-          "summary": "You can tick several clients in the Clients index and list them in one go. They all share the same listing details.",
-          "steps": [
-            "Go to the Clients index.",
-            "Tick the checkbox of each client you want to sell, then click LIST FOR SALE.",
-            "Fill in the Offer Price per Client, Start Date and End Date.",
-            "After it succeeds, view your listing on the EzOpt marketplace."
-          ],
-          "note": "All clients listed together share the same price per client and the same dates.",
-          "link": "https://help.blazetech.my/docs/ezopt/lesson-1/listing-multiple-clients-for-sale/"
-        },
-        {
-          "color": "blue",
-          "id": "instant-acquisition",
+          "id": "buy-clients",
           "icon": "check",
-          "title": "Buy One Client Instantly",
-          "tagline": "Buy one client straight away",
-          "summary": "The buyer picks a listing and a designated Cosec, then pays through an emailed link. Once paid, the listing is ready for transfer.",
+          "title": "Buy Clients",
+          "tagline": "Buy one client or several",
+          "summary": "Pick a listing and a designated Cosec, then pay the invoice sent to your email.",
           "steps": [
-            "Open a listing, click I'M INTERESTED, then choose a designated Cosec.",
-            "Click PROCEED. The listing becomes IN PROCESS and an invoice with a payment link is emailed to you.",
-            "Pay the invoice. The listing becomes PENDING and the transfer can continue."
+            "Open a listing and click I'M INTERESTED. For several clients, click ADD TO CART instead.",
+            "Choose a designated Cosec and click PROCEED.",
+            "For a cart, open My Cart, click CHECK OUT, then PLACE ORDER.",
+            "Pay the invoice from your email. The listing becomes PENDING."
           ],
           "note": "A Cosec is required because they handle onboarding after payment and transfer.",
           "link": "https://help.blazetech.my/docs/ezopt/acquiring-client-from-the-ezopt-marketplace/instant-acquisition-for-single-client/",
@@ -308,37 +276,16 @@
         },
         {
           "color": "blue",
-          "id": "ezopt-cart",
-          "icon": "layers",
-          "title": "EzOpt Cart",
-          "tagline": "Buy several clients in one order",
-          "summary": "The buyer adds listings to a cart, picks a designated Cosec for each, and checks out together. Payment moves each listing forward so the transfer can begin.",
-          "steps": [
-            "Open a listing, click ADD TO CART, choose a designated Cosec, then click PROCEED.",
-            "Repeat for every other client you want.",
-            "Click the My Cart tab to review, then click CHECK OUT.",
-            "On the CHECK OUT page, confirm each client has the right Cosec, then click PLACE ORDER.",
-            "Each listing becomes IN PROCESS, and an invoice and payment link are emailed to you.",
-            "After payment succeeds, each listing becomes PENDING and the transfer can proceed."
-          ],
-          "note": "The designated Cosec handles onboarding after payment and transfer.",
-          "link": "https://help.blazetech.my/docs/ezopt/acquiring-client-from-the-ezopt-marketplace/ezopt-cart-for-multiple-clients/",
-          "shot": "/img/ezopt/ezopt-cart.png"
-        },
-        {
-          "color": "blue",
           "id": "client-transfer-process",
           "icon": "send",
-          "title": "Client Transfer Process",
-          "tagline": "Complete the handover after payment",
-          "summary": "After payment, the selling firm uploads documents and finalises the transfer. The designated Cosec then accepts the client and finishes onboarding.",
+          "title": "Transfer Process",
+          "tagline": "Finish the handover after payment",
+          "summary": "After payment, the selling firm uploads documents and finalises the transfer. The designated Cosec then accepts the client.",
           "steps": [
-            "The buyer firm waits for the selling firm to upload the required documents.",
-            "The selling firm uploads the required files.",
-            "The selling firm clicks FINALIZE TRANSFER, then YES, PROCEED! in the pop-up to confirm.",
-            "The buying firm and the designated Cosec are notified that the transfer succeeded.",
+            "The selling firm uploads the required documents.",
+            "The selling firm clicks FINALIZE TRANSFER, then YES, PROCEED!.",
             "The designated Cosec goes to the Clients index and clicks TRANSFER REQUESTS.",
-            "The Cosec accepts the transfer and completes onboarding. The client then shows in their client index."
+            "The Cosec accepts the transfer and completes onboarding."
           ],
           "note": "The transfer only starts once payment is done and the listing shows PENDING.",
           "link": "https://help.blazetech.my/docs/ezopt/client-transfer-process/"
@@ -358,41 +305,39 @@
           "color": "blue",
           "id": "firm-subscribe",
           "icon": "subscription",
-          "title": "Subscribe to e-Invoice (Firm)",
-          "tagline": "Turn on e-Invoice for your firm",
-          "summary": "A firm user fills in the firm's billing and bank details, picks a monthly package, and pays to activate e-Invoice. After payment, the firm must wait for whitelisting before it can be used.",
+          "title": "Firm: Subscribe",
+          "tagline": "For firms: turn on e-Invoice",
+          "summary": "Fill in your billing and bank details, pick a monthly package and pay. After payment, wait for whitelisting before you use it.",
           "steps": [
-            "Log in as Firm, open Firm Profile, click EDIT, fill in the billing address, then click SAVE DETAILS.",
-            "Choose E-INVOICE from the menu, open Setting, enter the firm's bank details, and click Update.",
-            "Back on the E-Invoice page, click Subscribe, enter your MSIC code, pick a package, and click Subscribe.",
-            "Open the payment email and click Pay Now. The subscription shows PENDING until you pay.",
-            "After payment, follow the link on the success page. Whitelisting can take 1 to 2 days or longer.",
-            "When the status shows ACTIVE, your invoice quota appears on the firm dashboard."
+            "Open Firm Profile, click EDIT, fill in the billing address and click SAVE DETAILS.",
+            "In the E-INVOICE menu, open Setting, enter the bank details and click Update.",
+            "Click Subscribe, enter your MSIC code and pick a package.",
+            "Pay through the emailed link, then wait 1 to 2 days for whitelisting.",
+            "When the status shows ACTIVE, your invoice quota appears on the dashboard."
           ],
-          "note": "First-time subscribers get one free month but still pay a one-time integration fee. The FIUU ACCOUNT menu appears once active and is optional.",
+          "note": "First-time subscribers get one free month but still pay a one-time integration fee.",
           "link": "https://help.blazetech.my/docs/e-invoice/firm-user/subscribe-to-e-invoice/",
           "shots": {
             "0": "/img/einvoice/firm-profile.png",
             "1": "/img/einvoice/firm-settings.png",
-            "5": "/img/einvoice/firm-quota.png"
+            "4": "/img/einvoice/firm-quota.png"
           }
         },
         {
           "color": "blue",
           "id": "firm-issue-without-fiuu",
           "icon": "document",
-          "title": "Firm: Issue e-Invoice without FIUU",
-          "tagline": "Send invoices and record payments by hand",
-          "summary": "Firms without a FIUU account can still create and process e-Invoices for their clients. Payment is not tracked online, so you record it yourself.",
+          "title": "Firm: Issue Invoices",
+          "tagline": "For firms: send invoices without FIUU",
+          "summary": "Create and send e-Invoices to your clients. Without a FIUU account, you record payment yourself.",
           "steps": [
-            "Wait 1 to 2 days after subscribing, open the e-Invoice menu, tick the acknowledgement, and click Continue.",
-            "Open the client, click UPDATE, fill in the PIC and billing address, then click UPDATE BILLING.",
-            "From the Clients listing click CREATE. If an alert appears, click Got it.",
-            "Add items, plus taxes or discounts if needed, then click SAVE AS DRAFT.",
+            "Open the e-Invoice menu, tick the acknowledgement and click Continue.",
+            "Open the client, click UPDATE and fill in the PIC and billing address.",
+            "Click CREATE, add the items and click SAVE AS DRAFT.",
             "Click PROCESS to issue the invoice. An email goes to the PIC.",
-            "Use PRINT for a PDF, View for the LHDN link, or MARK AS PAID to record the payment and click SAVE."
+            "Use PRINT for a PDF, or MARK AS PAID to record the payment."
           ],
-          "note": "You can only edit an invoice while it is in DRAFT. Payment status never updates by itself.",
+          "note": "You can only edit an invoice while it is in DRAFT.",
           "link": "https://help.blazetech.my/docs/e-invoice/firm-user/issue-e-invoice-without-fiuu-account/",
           "shots": {
             "0": "/img/einvoice/firm-setup.png"
@@ -402,17 +347,16 @@
           "color": "blue",
           "id": "firm-issue-with-fiuu",
           "icon": "send",
-          "title": "Firm: Issue e-Invoice with FIUU",
-          "tagline": "Let clients pay invoices online",
-          "summary": "Firms can register for a FIUU account so clients get a payment link with each invoice. You submit a registration form, then enter the keys FIUU gives you and verify them.",
+          "title": "Firm: Add FIUU",
+          "tagline": "For firms: let clients pay online",
+          "summary": "Register a FIUU account so every invoice carries a payment link for your client.",
           "steps": [
-            "Open the FIUU ACCOUNT menu and fill in the form: company information, products sold and the required documents.",
-            "Click SAVE to keep it for later, or PROCESS to submit it to FIUU.",
-            "Wait 1 to 7 working days for FIUU to send the Merchant ID and keys, then enter them on the Fiuu account page.",
-            "Give your online banking details, make the RM1 authorization payment, and click Submit.",
-            "After the success page appears, issue e-Invoices as usual. Clients get the invoice and a payment link."
+            "Open FIUU ACCOUNT and fill in the form with company information, products and documents.",
+            "Click SAVE to keep it for later, or PROCESS to submit it.",
+            "Wait 1 to 7 working days, then enter the Merchant ID and keys FIUU sends you.",
+            "Make the RM1 authorization payment and click Submit."
           ],
-          "note": "The RM1 authorization payment is refunded, and the banking details are used for that refund.",
+          "note": "The RM1 authorization payment is refunded.",
           "link": "https://help.blazetech.my/docs/e-invoice/firm-user/issue-e-invoice-with-fiuu-account/",
           "shots": {
             "0": "/img/einvoice/fiuu-landing.png",
@@ -423,56 +367,53 @@
           "color": "blue",
           "id": "director-subscribe",
           "icon": "person",
-          "title": "Director: Subscribe to e-Invoice",
-          "tagline": "Subscribe a client and create its Invoice Admin",
-          "summary": "A director subscribes a client to e-Invoice, which also creates an Invoice Admin account for that client. The Invoice Admin then sets a password and completes settings.",
+          "title": "Director: Subscribe",
+          "tagline": "For directors: subscribe a client",
+          "summary": "Subscribing a client also creates an Invoice Admin account for that client.",
           "steps": [
             "Select VIEW SUBSCRIPTION and complete Director Info and Billing Address.",
             "Open Subscriptions, click New Subscription, pick the client and package, and click Subscribe.",
-            "Choose the client's existing email or a new one for the Invoice Admin account.",
-            "Click Pay Now in the emailed payment link, then click HOW TO ADD INTERMEDIARY and follow it.",
-            "The Invoice Admin resets the password, logs in, opens SETTINGS, and clicks SAVE CHANGES."
+            "Choose the email for the Invoice Admin account, then pay through the emailed link.",
+            "The Invoice Admin resets the password, logs in, opens SETTINGS and clicks SAVE CHANGES."
           ],
-          "note": "Complete the director details and choose the Invoice Admin email before subscribing. First subscriptions include an integration fee and one free month. Use starts within 1 to 2 days.",
+          "note": "First subscriptions include an integration fee and one free month. Use starts within 1 to 2 days.",
           "link": "https://help.blazetech.my/docs/e-invoice/director-user/subscribe-to-e-invoice/"
-        },
-        {
-          "color": "blue",
-          "id": "admin-issue-with-fiuu",
-          "icon": "send",
-          "title": "Invoice Admin: Issue e-Invoice with FIUU",
-          "tagline": "Add payment links to your invoices",
-          "summary": "The Invoice Admin registers a FIUU account so processed e-Invoices carry a payment link. You send the company details and agreement form, then enter the keys FIUU provides.",
-          "steps": [
-            "Select FIUU ACCOUNT, fill in the Company Information form, and add your products.",
-            "Under Download the Form, get the agreement form, complete it by hand, scan it, and upload it.",
-            "Click the process button to send it to FIUU. Setup usually takes 1 to 7 working days.",
-            "Click EDIT on the FIUU ACCOUNT page, enter the merchant ID and keys, and click UPDATE.",
-            "Pay the RM1 authorization link from the email and give your online banking details in the pop-up."
-          ],
-          "note": "Banking details are used only for refunds, which take 1 to 2 weeks.",
-          "link": "https://help.blazetech.my/docs/e-invoice/invoice-admin-user/issue-e-invoice-with-fiuu-account/",
-          "shots": {
-            "0": "/img/einvoice/fiuu-landing.png",
-            "1": "/img/einvoice/fiuu-documents.png"
-          }
         },
         {
           "color": "blue",
           "id": "admin-issue-without-fiuu",
           "icon": "clipboard",
-          "title": "Invoice Admin: Issue e-Invoice without FIUU",
-          "tagline": "Build a library, then invoice customers",
-          "summary": "The Invoice Admin adds customers and items to the Library, then creates, processes and manually marks invoices as paid. No payment link is included without a FIUU account.",
+          "title": "Invoice Admin: Issue Invoices",
+          "tagline": "For Invoice Admins: send invoices without FIUU",
+          "summary": "Add customers and items to the Library, then create and send invoices. Without FIUU, you mark them as paid yourself.",
           "steps": [
-            "In the Library menu, open CUSTOMERS and add one by form, or click IMPORT CUSTOMER with the template.",
-            "Open ITEMS, click ADD or IMPORT, and save items with CREATE or IMPORT.",
-            "In the E-INVOICE menu, create an invoice, pick the customer and items from your library, and click SAVE AS DRAFT.",
+            "In the Library menu, add your customers and items one by one, or use IMPORT.",
+            "In the E-INVOICE menu, create an invoice, pick the customer and items, and click SAVE AS DRAFT.",
             "Click PROCESS to email the invoice to the customer.",
-            "When it is paid, click MARK AS PAID, enter the payment details, and click SAVE."
+            "When it is paid, click MARK AS PAID, enter the details and click SAVE."
           ],
-          "note": "Excel uploads fail unless you use the downloaded template.",
+          "note": "Excel uploads only work with the downloaded template.",
           "link": "https://help.blazetech.my/docs/e-invoice/invoice-admin-user/issue-e-invoice-without-fiuu-account/"
+        },
+        {
+          "color": "blue",
+          "id": "admin-issue-with-fiuu",
+          "icon": "send",
+          "title": "Invoice Admin: Add FIUU",
+          "tagline": "For Invoice Admins: add payment links",
+          "summary": "Register a FIUU account so processed invoices carry a payment link.",
+          "steps": [
+            "Select FIUU ACCOUNT, fill in the company form and add your products.",
+            "Download the agreement form, complete it, scan it and upload it.",
+            "Click the process button to send it to FIUU. This takes 1 to 7 working days.",
+            "Enter the merchant ID and keys, click UPDATE, then pay the RM1 authorization link."
+          ],
+          "note": "Banking details are used only for refunds.",
+          "link": "https://help.blazetech.my/docs/e-invoice/invoice-admin-user/issue-e-invoice-with-fiuu-account/",
+          "shots": {
+            "0": "/img/einvoice/fiuu-landing.png",
+            "1": "/img/einvoice/fiuu-documents.png"
+          }
         }
       ],
       "blurb": "Manage your e-Invoices efficiently.",

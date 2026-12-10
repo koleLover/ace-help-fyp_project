@@ -86,7 +86,6 @@
             <section class="responsibilities" id="responsibilities">
                 <div class="resp-head">
                     <h2>What a {{ str_replace(' User', '', $role['name']) }} user can focus on</h2>
-                    <p>{{ count($role['responsibilities']) }} clear areas, shown without distracting statistics.</p>
                 </div>
                 <div class="responsibility-grid">
                     @foreach ($role['responsibilities'] as $item)

@@ -80,12 +80,17 @@
         </section>
 
         <section class="sg-home" id="step-guide">
-            <div class="sg-home__head">
-                <span class="ft-pill"><x-icon name="layers" :size="15" /> STEP BY STEP</span>
-                <h2>A step by step guide for ACE</h2>
+            <div class="sgx-head">
+                <span class="sgx-eyebrow"><span>STEP BY STEP</span></span>
+                <h2>A step by step guide for <em>ACE</em></h2>
                 <p>Find the first steps for your role, in the order to follow them.</p>
             </div>
             <x-step-guide />
+            <div class="sgx-help">
+                <span class="sgx-help__q">?</span>
+                <div class="sgx-help__tx"><strong>Not sure which role is yours?</strong><span>Find out more about each role and what you can do in ACE.</span></div>
+                <a class="sgx-help__btn" href="{{ route('roles') }}">Explore the roles <x-icon name="arrow" :size="18" /></a>
+            </div>
         </section>
 
         <section class="pp" id="popular">
@@ -119,13 +124,6 @@
             </div>
         </section>
 
-        <section class="rc">
-            <div>
-                <h2>Not sure which role is yours?</h2>
-                <p>Firm, Cosec, Assistant or Director: each role has its own guide with what that person does in ACE.</p>
-            </div>
-            <a class="button button--light" href="{{ route('roles') }}">Explore the roles <x-icon name="arrow" :size="18" /></a>
-        </section>
     </main>
 
     <footer class="footer">

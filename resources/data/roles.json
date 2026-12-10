@@ -30,13 +30,13 @@
       {
         "icon": "users",
         "title": "Manage Cosec Accounts",
-        "description": "Register and organise Cosec access under the firm account where supported.",
+        "description": "Create and manage the Cosec accounts under your firm.",
         "topic": "creating-account"
       },
       {
         "icon": "people",
         "title": "Manage Clients and Groups",
-        "description": "View the firm client portfolio and organise clients into useful groups.",
+        "description": "See your firm's clients and sort them into groups.",
         "detail": {
           "summary": "As a Firm user you can see the list of clients registered under the Cosecs your firm created. You can also sort clients into groups. Groups matter because they decide billing and which templates a client can use.",
           "points": [
@@ -52,13 +52,13 @@
       {
         "icon": "subscription",
         "title": "Manage Subscriptions",
-        "description": "Review subscription options, registration, and renewal information.",
+        "description": "Check subscription packages and renewals.",
         "topic": "packages"
       },
       {
         "icon": "tasks",
         "title": "View Tasks",
-        "description": "See the tasks under your firm in the Task Listing.",
+        "description": "See the tasks under your firm.",
         "detail": {
           "summary": "As a Firm, you can **view** the Task Listing. Creating and updating tasks is done by the Cosec.",
           "points": [
@@ -72,13 +72,13 @@
       {
         "icon": "layers",
         "title": "Business Plans",
-        "description": "Create plans with a name, price and remarks. Group templates into categories and attach them. The plan decides which templates a client can use.",
+        "description": "Choose which templates your clients can use.",
         "topic": "business-plans"
       },
       {
         "icon": "users",
         "title": "Cosec List",
-        "description": "See every Cosec under the firm with their status, clients and package. Open a Cosec to view the profile.",
+        "description": "See every Cosec in your firm, with their clients and package.",
         "topic": "creating-account",
         "detail": {
           "summary": "The Cosec page lists every Cosec registered under your firm. It lets you see at a glance who is active and how many clients each Cosec has. Selecting a row opens more details about that Cosec.",
@@ -93,13 +93,13 @@
       {
         "icon": "subscription",
         "title": "Firm Profile",
-        "description": "Edit the firm details and address.",
+        "description": "Update your firm's details and address.",
         "topic": "edit-profile"
       },
       {
         "icon": "subscription",
         "title": "Payments and e-Invoice",
-        "description": "See Payment History, subscribe to e-Invoice and set up the FIUU Account.",
+        "description": "Check payments and set up e-Invoice.",
         "detail": {
           "summary": "Manage e-Invoice, the FIUU Account and payments in one place.",
           "points": [
@@ -113,7 +113,7 @@
       {
         "icon": "check",
         "title": "Dashboard Totals",
-        "description": "See the total Cosecs, clients and assistants registered, plus pending tasks and your remaining invoice quota.",
+        "description": "See your firm's totals at a glance.",
         "detail": {
           "summary": "The Firm dashboard is the first screen after you log in. It gives a quick count of how big your firm account is, so you do not have to open each list to find out.",
           "points": [
@@ -178,7 +178,7 @@
       {
         "icon": "folder",
         "title": "Dashboard for Client Records",
-        "description": "Open a client to see its details and the registers kept for it: members, directors, managers, beneficial owners and charges.",
+        "description": "Open a client to see its details and registers.",
         "detail": {
           "summary": "This is where each client's information and statutory registers are kept. Open a client from your Clients page, then use the Client Menu to see its details and registers.",
           "points": [
@@ -207,19 +207,19 @@
       {
         "icon": "tasks",
         "title": "Tasks and Reminders",
-        "description": "Create tasks with several email or in-app reminders, remarks and attached templates.",
+        "description": "Create tasks, set reminders and leave remarks.",
         "topic": "tasks"
       },
       {
         "icon": "building",
         "title": "Adding Clients",
-        "description": "Add a client by hand or import with MBRS, Section 14 or Excel files.",
+        "description": "Add a client by hand, or import many at once.",
         "topic": "add-clients"
       },
       {
         "icon": "document",
         "title": "Documents and Filings",
-        "description": "Use templates and the client storeroom to keep supported records organised.",
+        "description": "Create documents from templates and keep them in the Storeroom.",
         "detail": {
           "summary": "Templates create the PDFs you need, such as SSM Annual Returns. The client Storeroom keeps them in folders. As a Cosec you have full Storeroom access, so you can save and organise every document in one place.",
           "points": [
@@ -243,25 +243,25 @@
       {
         "icon": "document",
         "title": "Shares and Certificates",
-        "description": "Run allotments, transfers and reductions in a draft-then-process flow, then generate certificates.",
+        "description": "Handle share allotments and transfers, then generate certificates.",
         "topic": "share-transfer"
       },
       {
         "icon": "send",
         "title": "Director e-Signature",
-        "description": "Fill a template, tick the directors and request their signatures online.",
+        "description": "Send a document to directors to sign online.",
         "topic": "esign"
       },
       {
         "icon": "person",
         "title": "Signature and CTC Stamp",
-        "description": "Draw or upload a signature, and create dated CTC signatures for certified true copies.",
+        "description": "Save your signature and stamp certified true copies.",
         "topic": "signatures"
       },
       {
         "icon": "users",
         "title": "Assistants",
-        "description": "Add assistants and choose which clients each one works on.",
+        "description": "Add assistants and choose which clients they work on.",
         "topic": "assistants"
       }
     ],
@@ -312,7 +312,7 @@
       {
         "icon": "folder",
         "title": "Dashboard for Client Records",
-        "description": "Open the clients assigned to you and work with their records and registers.",
+        "description": "See the clients assigned to you and their records.",
         "detail": {
           "summary": "This is where the clients assigned to you are kept, with their information and registers. Open a client from your Clients page, then use the Client Menu.",
           "points": [
@@ -341,25 +341,25 @@
       {
         "icon": "users",
         "title": "Assigned by the Cosec",
-        "description": "A Cosec gives you clients one by one from the Assistant column. You work on the clients assigned to you.",
+        "description": "Your Cosec gives you clients to work on.",
         "topic": "assistants"
       },
       {
         "icon": "tasks",
         "title": "Tasks and Reminders",
-        "description": "Create tasks with several email or in-app reminders, remarks and attached templates.",
+        "description": "Create tasks and set reminders for yourself.",
         "topic": "tasks"
       },
       {
         "icon": "tasks",
         "title": "Task Remarks",
-        "description": "Cosecs can leave remarks on a task addressed to an assistant. Check the Latest Remark column in the task list.",
+        "description": "Read remarks your Cosec leaves on a task.",
         "topic": "tasks"
       },
       {
         "icon": "document",
         "title": "Documents and Filings",
-        "description": "Use templates and the client storeroom to keep supported records organised.",
+        "description": "Create documents from templates and keep them in the Storeroom.",
         "detail": {
           "summary": "Templates create the PDFs you need, such as SSM Annual Returns. The client Storeroom keeps them in folders. As a Cosec you have full Storeroom access, so you can save and organise every document in one place.",
           "points": [
@@ -383,19 +383,19 @@
       {
         "icon": "send",
         "title": "Director e-Signature",
-        "description": "Fill a template, tick the directors and request their signatures online.",
+        "description": "Send a document to directors to sign online.",
         "topic": "esign"
       },
       {
         "icon": "document",
         "title": "Shares and Certificates",
-        "description": "Run allotments, transfers and reductions in a draft-then-process flow, then generate certificates.",
+        "description": "Handle share allotments and transfers, then generate certificates.",
         "topic": "share-transfer"
       },
       {
         "icon": "spark",
         "title": "Support and Onboarding",
-        "description": "Help with documented new-client onboarding tasks where assigned.",
+        "description": "Help onboard new clients when your Cosec assigns it.",
         "detail": {
           "summary": "An assistant can onboard a new client by completing a task and filling in the client form. When you finish, the client appears in the Client Listing. Take care with the year-end date, because it creates the next task automatically.",
           "points": [
@@ -440,48 +440,55 @@
     "name": "Director",
     "eyebrow": "Review and response",
     "phrase": "Stay informed and review important matters.",
-    "description": "Review assigned items, access relevant board documents, check approval status, and respond to items where permitted.",
+    "description": "Check pending tasks, read board documents, sign documents online, and subscribe clients to e-Invoice.",
     "intro": "Keep attention on the items shared with you, review the supporting detail, and respond only through actions available to your account.",
     "accent": "#df7925",
     "pale": "#fff1e4",
     "capabilities": [
       {
-        "icon": "inbox",
-        "label": "Assigned items"
+        "icon": "tasks",
+        "label": "Tasks"
       },
       {
         "icon": "document",
-        "label": "Board documents"
+        "label": "Documents"
       },
       {
-        "icon": "review",
-        "label": "Review"
+        "icon": "person",
+        "label": "e-Signature"
       },
       {
-        "icon": "bell",
-        "label": "Updates"
+        "icon": "subscription",
+        "label": "e-Invoice"
       }
     ],
     "responsibilities": [
       {
         "icon": "inbox",
-        "title": "Pending or Assigned Items",
-        "description": "Focus on items specifically shared with or assigned to your account.",
+        "title": "Pending Tasks",
+        "description": "See your pending tasks and which ones are due soon.",
         "detail": {
-          "summary": "In ACE, the things you need to act on are shown as tasks. Tasks work like a personal to-do list. Some are created automatically by the system and others by your company secretary (Cosec). Checking them regularly helps you see what is waiting for you and avoid missing deadlines.",
+          "summary": "In ACE, the things you need to act on are shown as tasks. Tasks work like a personal to-do list. Some are created automatically by the system and others by your company secretary (Cosec). Your dashboard shows your pending tasks, your directorships and the tasks nearing their deadline, so you can deal with the most urgent ones first.",
           "points": [
-            "Tasks track actions that a firm, Cosec or director needs to complete",
-            "Each task has a status of PENDING or COMPLETED, and a deadline",
+            "See tasks with the status PENDING or COMPLETED, each with a deadline",
+            "See your directorships (the companies you are a director of)",
+            "See pending tasks that are close to their deadline",
             "A document sent for your signature arrives as a task called New Signature Request",
             "Mark a task as completed once it is done"
           ],
-          "note": "What you see depends on what your Cosec has sent to your account."
+          "steps": [
+            "Activate your account and complete your profile",
+            "Open your dashboard and check Pending Tasks",
+            "Open a task to read the details and act on it",
+            "Check your Inbox for messages"
+          ],
+          "note": "What you see depends on what your Cosec has sent to your account. Tasks may be created automatically by the system or by your Cosec."
         }
       },
       {
         "icon": "document",
         "title": "Board Documents",
-        "description": "Access relevant supporting documents when they are made available.",
+        "description": "Read the documents your Cosec sends you.",
         "detail": {
           "summary": "Documents reach a Director through the items your Cosec sends. When a Cosec asks you to sign a document, you open that document from your pending task and read it before you decide to approve or reject it.",
           "points": [
@@ -496,7 +503,7 @@
       {
         "icon": "bell",
         "title": "Inbox or Notifications",
-        "description": "Follow relevant updates through the communication tools available to you.",
+        "description": "Read messages and announcements from ACE and other Directors.",
         "detail": {
           "summary": "The Inbox is ACE's internal messaging system. It lets you send messages to people within your circle. ACE also sends notifications and important announcements to all users, so it is a good idea to check your Inbox often.",
           "points": [
@@ -513,42 +520,21 @@
         }
       },
       {
-        "icon": "inbox",
-        "title": "Pending Tasks",
-        "description": "Your dashboard shows pending tasks, your directorships and tasks nearing their deadline.",
-        "detail": {
-          "summary": "Pending Tasks is where you check what you still need to do in ACE. Your dashboard shows your pending tasks, your directorships and the tasks that are nearing their deadline, so you can deal with the most urgent ones first.",
-          "points": [
-            "See tasks with the status PENDING or COMPLETED, each with a deadline",
-            "See your directorships (the companies you are a director of)",
-            "See pending tasks that are close to their deadline",
-            "Mark a task as completed once you have done it"
-          ],
-          "steps": [
-            "Activate your account and complete your profile",
-            "Open your dashboard and check Pending Tasks",
-            "Open a task to read the details and act on it",
-            "Check your Inbox for messages"
-          ],
-          "note": "Tasks may be created automatically by the system or by your Cosec."
-        }
-      },
-      {
         "icon": "person",
-        "title": "Your Signature",
-        "description": "Save a signature under Director Profile > Signature by drawing it online or uploading an image.",
+        "title": "e-Signature",
+        "description": "Save your signature once, by drawing it or uploading an image.",
         "topic": "signatures"
       },
       {
         "icon": "check",
         "title": "Approve or Reject",
-        "description": "Open a signature request, click APPROVE or REJECT, choose a saved signature and click SIGN DOCUMENT.",
+        "description": "Open a signature request, then approve or reject it.",
         "topic": "esign"
       },
       {
         "icon": "subscription",
         "title": "e-Invoice",
-        "description": "Subscribe a client to e-Invoice and set up its Invoice Admin.",
+        "description": "Subscribe a client to e-Invoice. This also creates its Invoice Admin.",
         "detail": {
           "summary": "A Director can subscribe a client to e-Invoice. The client then gets an Invoice Admin account, which issues the invoices.",
           "steps": [

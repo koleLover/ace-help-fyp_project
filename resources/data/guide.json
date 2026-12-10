@@ -9,7 +9,10 @@
         "Set up your Cosec login",
         "Set up a business plan for your clients",
         "Check the firm's revenue projections"
-      ]
+      ],
+      "key": "firm",
+      "tone": "mint",
+      "tag": "Set up your firm and manage your business."
     },
     {
       "name": "As a Cosec",
@@ -19,7 +22,10 @@
         "Complete your profile",
         "Add your first client",
         "Add your assistants and assign clients to them"
-      ]
+      ],
+      "key": "cosec",
+      "tone": "purple",
+      "tag": "Manage your clients and oversee the firm."
     },
     {
       "name": "As a Cosec assistant",
@@ -27,7 +33,10 @@
       "steps": [
         "Activate your account",
         "Manage the clients assigned by your Cosec"
-      ]
+      ],
+      "key": "assistant",
+      "tone": "sky",
+      "tag": "Support your Cosec and manage clients."
     }
   ]
 }

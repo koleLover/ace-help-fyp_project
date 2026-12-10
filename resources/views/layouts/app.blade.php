@@ -107,6 +107,8 @@
             function check() {
                 // Up button: after scrolling down a little. Down button: until we are near the end of the page.
                 up.classList.toggle("to-top--show", window.scrollY > 400);
+                // Down button sits at the bottom spot first; it moves up when the up button appears under it.
+                down.classList.toggle("to-bottom--raised", window.scrollY > 400);
                 down.classList.toggle("to-top--show", window.scrollY + window.innerHeight < pageEnd() - 300);
             }
             window.addEventListener("scroll", check, { passive: true });

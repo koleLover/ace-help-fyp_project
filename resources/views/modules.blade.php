@@ -39,20 +39,28 @@
         </div>
 
         <div class="md-more md-more--bar">
-            <a class="button button--primary md-more__back" href="{{ route('modules.all') }}">
-                <x-icon name="chevron" :size="16" class="md-back-icon" /> Back to all modules
-            </a>
             @php
-                // Next module in the list (the last one goes back to the first)
+                // Previous and next module in the list (they wrap around at the ends)
                 $list = collect($modules)->values();
                 $at = $list->search(fn ($m) => $m['slug'] === $module['slug']);
                 $nextModule = $at === false ? null : $list[($at + 1) % $list->count()];
+                $prevModule = $at === false ? null : $list[($at - 1 + $list->count()) % $list->count()];
             @endphp
-            @if ($nextModule && $nextModule['slug'] !== $module['slug'])
-                <a class="button button--outline" href="{{ route('modules', $nextModule['slug']) }}">
-                    Next module: {{ $nextModule['name'] }} <x-icon name="arrow" :size="18" />
-                </a>
-            @endif
+            <div class="md-more__row">
+                @if ($prevModule && $prevModule['slug'] !== $module['slug'])
+                    <a class="button button--outline" href="{{ route('modules', $prevModule['slug']) }}">
+                        <span style="display:inline-flex;transform:rotate(180deg)"><x-icon name="arrow" :size="18" /></span> Previous module: {{ $prevModule['name'] }}
+                    </a>
+                @endif
+                @if ($nextModule && $nextModule['slug'] !== $module['slug'])
+                    <a class="button button--outline" href="{{ route('modules', $nextModule['slug']) }}">
+                        Next module: {{ $nextModule['name'] }} <x-icon name="arrow" :size="18" />
+                    </a>
+                @endif
+            </div>
+            <a class="button button--primary md-more__back" href="{{ route('modules.all') }}">
+                <x-icon name="chevron" :size="16" class="md-back-icon" /> Back to all modules
+            </a>
         </div>
     </main>
 
